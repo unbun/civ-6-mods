@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vancouver Configuration for Civilization Selection Screen -->
+<GameData>
+	<Players>
+		<!-- Standard/Vanilla -->
+		<Row>
+			<Domain>Players:StandardPlayers</Domain>
+			<CivilizationType>CIVILIZATION_VANCOUVER</CivilizationType>
+			<LeaderType>LEADER_ROBERTO_LUONGO</LeaderType>
+			<CivilizationName>LOC_CIVILIZATION_VANCOUVER_NAME</CivilizationName>
+			<CivilizationIcon>ICON_CIVILIZATION_VANCOUVER</CivilizationIcon>
+			<LeaderName>LOC_LEADER_ROBERTO_LUONGO_NAME</LeaderName>
+			<LeaderIcon>ICON_LEADER_ROBERTO_LUONGO</LeaderIcon>
+			<CivilizationAbilityName>LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_NAME</CivilizationAbilityName>
+			<CivilizationAbilityDescription>LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_DESCRIPTION</CivilizationAbilityDescription>
+			<CivilizationAbilityIcon>ICON_CIVILIZATION_VANCOUVER</CivilizationAbilityIcon>
+			<LeaderAbilityName>LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_NAME</LeaderAbilityName>
+			<LeaderAbilityDescription>LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_DESCRIPTION</LeaderAbilityDescription>
+			<LeaderAbilityIcon>ICON_LEADER_ROBERTO_LUONGO</LeaderAbilityIcon>
+			<Portrait>ICON_LEADER_ROBERTO_LUONGO</Portrait>
+			<PortraitBackground>LEADER_CLEOPATRA_BACKGROUND</PortraitBackground>
+		</Row>
+		<!-- Rise and Fall -->
+		<Row>
+			<Domain>Players:Expansion1_Players</Domain>
+			<CivilizationType>CIVILIZATION_VANCOUVER</CivilizationType>
+			<LeaderType>LEADER_ROBERTO_LUONGO</LeaderType>
+			<CivilizationName>LOC_CIVILIZATION_VANCOUVER_NAME</CivilizationName>
+			<CivilizationIcon>ICON_CIVILIZATION_VANCOUVER</CivilizationIcon>
+			<LeaderName>LOC_LEADER_ROBERTO_LUONGO_NAME</LeaderName>
+			<LeaderIcon>ICON_LEADER_ROBERTO_LUONGO</LeaderIcon>
+			<CivilizationAbilityName>LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_NAME</CivilizationAbilityName>
+			<CivilizationAbilityDescription>LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_DESCRIPTION</CivilizationAbilityDescription>
+			<CivilizationAbilityIcon>ICON_CIVILIZATION_VANCOUVER</CivilizationAbilityIcon>
+			<LeaderAbilityName>LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_NAME</LeaderAbilityName>
+			<LeaderAbilityDescription>LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_DESCRIPTION</LeaderAbilityDescription>
+			<LeaderAbilityIcon>ICON_LEADER_ROBERTO_LUONGO</LeaderAbilityIcon>
+			<Portrait>ICON_LEADER_ROBERTO_LUONGO</Portrait>
+			<PortraitBackground>LEADER_CLEOPATRA_BACKGROUND</PortraitBackground>
+		</Row>
+		<!-- Gathering Storm -->
+		<Row>
+			<Domain>Players:Expansion2_Players</Domain>
+			<CivilizationType>CIVILIZATION_VANCOUVER</CivilizationType>
+			<LeaderType>LEADER_ROBERTO_LUONGO</LeaderType>
+			<CivilizationName>LOC_CIVILIZATION_VANCOUVER_NAME</CivilizationName>
+			<CivilizationIcon>ICON_CIVILIZATION_VANCOUVER</CivilizationIcon>
+			<LeaderName>LOC_LEADER_ROBERTO_LUONGO_NAME</LeaderName>
+			<LeaderIcon>ICON_LEADER_ROBERTO_LUONGO</LeaderIcon>
+			<CivilizationAbilityName>LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_NAME</CivilizationAbilityName>
+			<CivilizationAbilityDescription>LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_DESCRIPTION</CivilizationAbilityDescription>
+			<CivilizationAbilityIcon>ICON_CIVILIZATION_VANCOUVER</CivilizationAbilityIcon>
+			<LeaderAbilityName>LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_NAME</LeaderAbilityName>
+			<LeaderAbilityDescription>LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_DESCRIPTION</LeaderAbilityDescription>
+			<LeaderAbilityIcon>ICON_LEADER_ROBERTO_LUONGO</LeaderAbilityIcon>
+			<Portrait>ICON_LEADER_ROBERTO_LUONGO</Portrait>
+			<PortraitBackground>LEADER_CLEOPATRA_BACKGROUND</PortraitBackground>
+		</Row>
+	</Players>
+
+	<PlayerItems>
+		<!-- Standard -->
+		<Row>
+			<Domain>Players:StandardPlayers</Domain>
+			<CivilizationType>CIVILIZATION_VANCOUVER</CivilizationType>
+			<LeaderType>LEADER_ROBERTO_LUONGO</LeaderType>
+			<Type>UNIT_VANCOUVER_CANUCKS_FAN</Type>
+			<Name>LOC_UNIT_VANCOUVER_CANUCKS_FAN_NAME</Name>
+			<Description>LOC_UNIT_VANCOUVER_CANUCKS_FAN_DESCRIPTION</Description>
+			<Icon>ICON_UNIT_VANCOUVER_CANUCKS_FAN</Icon>
+			<SortIndex>10</SortIndex>
+		</Row>
+		<Row>
+			<Domain>Players:StandardPlayers</Domain>
+			<CivilizationType>CIVILIZATION_VANCOUVER</CivilizationType>
+			<LeaderType>LEADER_ROBERTO_LUONGO</LeaderType>
+			<Type>IMPROVEMENT_TOTEM_POLE</Type>
+			<Name>LOC_IMPROVEMENT_TOTEM_POLE_NAME</Name>
+			<Description>LOC_IMPROVEMENT_TOTEM_POLE_DESCRIPTION</Description>
+			<Icon>ICON_IMPROVEMENT_TOTEM_POLE</Icon>
+			<SortIndex>20</SortIndex>
+		</Row>
+		<!-- Rise and Fall -->
+		<Row>
+			<Domain>Players:Expansion1_Players</Domain>
+			<CivilizationType>CIVILIZATION_VANCOUVER</CivilizationType>
+			<LeaderType>LEADER_ROBERTO_LUONGO</LeaderType>
+			<Type>UNIT_VANCOUVER_CANUCKS_FAN</Type>
+			<Name>LOC_UNIT_VANCOUVER_CANUCKS_FAN_NAME</Name>
+			<Description>LOC_UNIT_VANCOUVER_CANUCKS_FAN_DESCRIPTION</Description>
+			<Icon>ICON_UNIT_VANCOUVER_CANUCKS_FAN</Icon>
+			<SortIndex>10</SortIndex>
+		</Row>
+		<Row>
+			<Domain>Players:Expansion1_Players</Domain>
+			<CivilizationType>CIVILIZATION_VANCOUVER</CivilizationType>
+			<LeaderType>LEADER_ROBERTO_LUONGO</LeaderType>
+			<Type>IMPROVEMENT_TOTEM_POLE</Type>
+			<Name>LOC_IMPROVEMENT_TOTEM_POLE_NAME</Name>
+			<Description>LOC_IMPROVEMENT_TOTEM_POLE_DESCRIPTION</Description>
+			<Icon>ICON_IMPROVEMENT_TOTEM_POLE</Icon>
+			<SortIndex>20</SortIndex>
+		</Row>
+		<!-- Gathering Storm -->
+		<Row>
+			<Domain>Players:Expansion2_Players</Domain>
+			<CivilizationType>CIVILIZATION_VANCOUVER</CivilizationType>
+			<LeaderType>LEADER_ROBERTO_LUONGO</LeaderType>
+			<Type>UNIT_VANCOUVER_CANUCKS_FAN</Type>
+			<Name>LOC_UNIT_VANCOUVER_CANUCKS_FAN_NAME</Name>
+			<Description>LOC_UNIT_VANCOUVER_CANUCKS_FAN_DESCRIPTION</Description>
+			<Icon>ICON_UNIT_VANCOUVER_CANUCKS_FAN</Icon>
+			<SortIndex>10</SortIndex>
+		</Row>
+		<Row>
+			<Domain>Players:Expansion2_Players</Domain>
+			<CivilizationType>CIVILIZATION_VANCOUVER</CivilizationType>
+			<LeaderType>LEADER_ROBERTO_LUONGO</LeaderType>
+			<Type>IMPROVEMENT_TOTEM_POLE</Type>
+			<Name>LOC_IMPROVEMENT_TOTEM_POLE_NAME</Name>
+			<Description>LOC_IMPROVEMENT_TOTEM_POLE_DESCRIPTION</Description>
+			<Icon>ICON_IMPROVEMENT_TOTEM_POLE</Icon>
+			<SortIndex>20</SortIndex>
+		</Row>
+	</PlayerItems>
+</GameData>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- New York Unique Building: The Egg (replaces Museum) -->
+<GameData>
+	<!-- Define Types -->
+	<Types>
+		<Row Type="BUILDING_THE_EGG" Kind="KIND_BUILDING"/>
+	</Types>
+
+	<!-- Define the Building -->
+	<Buildings>
+		<Row>
+			<BuildingType>BUILDING_THE_EGG</BuildingType>
+			<Name>LOC_BUILDING_THE_EGG_NAME</Name>
+			<Description>LOC_BUILDING_THE_EGG_DESCRIPTION</Description>
+			<PrereqDistrict>DISTRICT_THEATER</PrereqDistrict>
+			<PrereqCivic>CIVIC_HUMANISM</PrereqCivic>
+			<TraitType>TRAIT_CIVILIZATION_BUILDING_THE_EGG</TraitType>
+			<Cost>265</Cost>
+			<Maintenance>2</Maintenance>
+			<AdvisorType>ADVISOR_CULTURE</AdvisorType>
+			<PurchaseYield>YIELD_GOLD</PurchaseYield>
+			<CitizenSlots>1</CitizenSlots>
+			<Entertainment>0</Entertainment>
+			<Housing>0</Housing>
+		</Row>
+	</Buildings>
+
+	<!-- Building Replaces Art Museum and Archaeological Museum -->
+	<BuildingReplaces>
+		<Row CivUniqueBuildingType="BUILDING_THE_EGG" ReplacesBuildingType="BUILDING_MUSEUM_ART"/>
+	</BuildingReplaces>
+
+	<!-- Building Yields: +2 Culture -->
+	<Building_YieldChanges>
+		<Row BuildingType="BUILDING_THE_EGG" YieldType="YIELD_CULTURE" YieldChange="2"/>
+	</Building_YieldChanges>
+
+	<!-- Great Person Points: +1 Writer, +1 Artist, +1 Musician -->
+	<Building_GreatPersonPoints>
+		<Row BuildingType="BUILDING_THE_EGG" GreatPersonClassType="GREAT_PERSON_CLASS_WRITER" PointsPerTurn="1"/>
+		<Row BuildingType="BUILDING_THE_EGG" GreatPersonClassType="GREAT_PERSON_CLASS_ARTIST" PointsPerTurn="1"/>
+		<Row BuildingType="BUILDING_THE_EGG" GreatPersonClassType="GREAT_PERSON_CLASS_MUSICIAN" PointsPerTurn="1"/>
+	</Building_GreatPersonPoints>
+
+	<!-- Great Works Slots: 2 Art slots -->
+	<Building_GreatWorks>
+		<Row BuildingType="BUILDING_THE_EGG" GreatWorkSlotType="GREATWORKSLOT_ART" NumSlots="2"/>
+	</Building_GreatWorks>
+</GameData>

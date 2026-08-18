@@ -1,0 +1,180 @@
+================================================================================
+CUSTOM ICON/ASSET GUIDE
+================================================================================
+
+This guide explains what images you need to create for custom icons.
+All images should be PNG format with transparency where needed.
+
+Place all images in the Textures/ folder.
+
+================================================================================
+VANCOUVER CIVILIZATION
+================================================================================
+
+1. CIVILIZATION ICON (Civ symbol - like the maple leaf for Canada)
+   ---------------------------------------------------------------
+   Filename pattern: ICON_CIVILIZATION_VANCOUVER_[SIZE].png
+
+   Required sizes (in pixels, square):
+   - ICON_CIVILIZATION_VANCOUVER_256.png   (256x256) - Civilopedia
+   - ICON_CIVILIZATION_VANCOUVER_80.png    (80x80)
+   - ICON_CIVILIZATION_VANCOUVER_64.png    (64x64)
+   - ICON_CIVILIZATION_VANCOUVER_50.png    (50x50)
+   - ICON_CIVILIZATION_VANCOUVER_48.png    (48x48)
+   - ICON_CIVILIZATION_VANCOUVER_45.png    (45x45)
+   - ICON_CIVILIZATION_VANCOUVER_44.png    (44x44)   - Important for menus
+   - ICON_CIVILIZATION_VANCOUVER_36.png    (36x36)
+   - ICON_CIVILIZATION_VANCOUVER_32.png    (32x32)
+   - ICON_CIVILIZATION_VANCOUVER_30.png    (30x30)
+   - ICON_CIVILIZATION_VANCOUVER_22.png    (22x22)
+
+   Design suggestion: Orca whale, totem pole, or mountain/ocean combo
+   Style: Simple silhouette that reads well at small sizes
+
+
+2. LEADER PORTRAIT (Roberto Luongo)
+   ---------------------------------
+   Filename pattern: ICON_LEADER_ROBERTO_LUONGO_[SIZE].png
+
+   Required sizes (square):
+   - ICON_LEADER_ROBERTO_LUONGO_256.png    (256x256) - Main portrait
+   - ICON_LEADER_ROBERTO_LUONGO_80.png     (80x80)
+   - ICON_LEADER_ROBERTO_LUONGO_64.png     (64x64)
+   - ICON_LEADER_ROBERTO_LUONGO_55.png     (55x55)
+   - ICON_LEADER_ROBERTO_LUONGO_50.png     (50x50)
+   - ICON_LEADER_ROBERTO_LUONGO_45.png     (45x45)
+   - ICON_LEADER_ROBERTO_LUONGO_32.png     (32x32)
+
+   Design note: For 256x256, use ~235x235 portrait centered with 10px padding
+
+
+3. UNIQUE UNIT ICON (Canucks Fan)
+   -------------------------------
+   Filename pattern: ICON_UNIT_VANCOUVER_CANUCKS_FAN_[SIZE].png
+
+   Required sizes:
+   - ICON_UNIT_VANCOUVER_CANUCKS_FAN_256.png   (256x256)
+   - ICON_UNIT_VANCOUVER_CANUCKS_FAN_200.png   (200x200)
+   - ICON_UNIT_VANCOUVER_CANUCKS_FAN_95.png    (95x95)   - Most important
+   - ICON_UNIT_VANCOUVER_CANUCKS_FAN_70.png    (70x70)
+   - ICON_UNIT_VANCOUVER_CANUCKS_FAN_50.png    (50x50)
+   - ICON_UNIT_VANCOUVER_CANUCKS_FAN_38.png    (38x38)
+
+   Design suggestion: Hockey fan silhouette, jersey, or riot gear
+
+
+4. UNIQUE IMPROVEMENT ICON (Totem Pole)
+   -------------------------------------
+   Filename pattern: ICON_IMPROVEMENT_TOTEM_POLE_[SIZE].png
+
+   Required sizes:
+   - ICON_IMPROVEMENT_TOTEM_POLE_256.png   (256x256)
+   - ICON_IMPROVEMENT_TOTEM_POLE_80.png    (80x80)
+   - ICON_IMPROVEMENT_TOTEM_POLE_50.png    (50x50)
+   - ICON_IMPROVEMENT_TOTEM_POLE_40.png    (40x40)
+   - ICON_IMPROVEMENT_TOTEM_POLE_38.png    (38x38)
+
+   Design suggestion: Stylized totem pole silhouette
+
+
+================================================================================
+NEW YORK CIVILIZATION
+================================================================================
+
+1. CIVILIZATION ICON (State symbol)
+   ---------------------------------
+   Filename pattern: ICON_CIVILIZATION_NEW_YORK_[SIZE].png
+
+   Same sizes as Vancouver civ icon (22, 30, 32, 36, 44, 45, 48, 50, 64, 80, 256)
+
+   Design suggestion: Statue of Liberty torch, Empire State Building silhouette,
+                      or the state seal elements
+
+
+2. LEADER PORTRAIT (Alexander Hamilton)
+   -------------------------------------
+   Filename pattern: ICON_LEADER_ALEXANDER_HAMILTON_[SIZE].png
+
+   Same sizes as Luongo (32, 45, 50, 55, 64, 80, 256)
+
+   Design note: Historical portrait style, similar to the $10 bill image
+
+
+3. UNIQUE UNIT ICON (Sal the Mule)
+   --------------------------------
+   Filename pattern: ICON_UNIT_NEW_YORK_SAL_MULE_[SIZE].png
+
+   Same sizes as Canucks Fan (38, 50, 70, 95, 200, 256)
+
+   Design suggestion: Mule with pack/trade goods
+
+
+4. UNIQUE BUILDING ICON (The Egg)
+   -------------------------------
+   Filename pattern: ICON_BUILDING_THE_EGG_[SIZE].png
+
+   Required sizes:
+   - ICON_BUILDING_THE_EGG_256.png    (256x256)
+   - ICON_BUILDING_THE_EGG_128.png    (128x128)
+   - ICON_BUILDING_THE_EGG_80.png     (80x80)
+   - ICON_BUILDING_THE_EGG_50.png     (50x50)
+   - ICON_BUILDING_THE_EGG_38.png     (38x38)
+   - ICON_BUILDING_THE_EGG_32.png     (32x32)
+
+   Design suggestion: The actual Egg building shape (oval/egg)
+
+
+================================================================================
+QUICK START - MINIMUM REQUIRED
+================================================================================
+
+If you want to get started quickly, create just these sizes first:
+
+VANCOUVER:
+- Textures/ICON_CIVILIZATION_VANCOUVER_256.png
+- Textures/ICON_CIVILIZATION_VANCOUVER_50.png
+- Textures/ICON_LEADER_ROBERTO_LUONGO_256.png
+- Textures/ICON_UNIT_VANCOUVER_CANUCKS_FAN_95.png
+- Textures/ICON_IMPROVEMENT_TOTEM_POLE_50.png
+
+NEW YORK:
+- Textures/ICON_CIVILIZATION_NEW_YORK_256.png
+- Textures/ICON_CIVILIZATION_NEW_YORK_50.png
+- Textures/ICON_LEADER_ALEXANDER_HAMILTON_256.png
+- Textures/ICON_UNIT_NEW_YORK_SAL_MULE_95.png
+- Textures/ICON_BUILDING_THE_EGG_50.png
+
+The game will scale these for missing sizes (with some quality loss).
+
+
+================================================================================
+IMAGE CREATION TIPS
+================================================================================
+
+1. Use PNG format with transparency (alpha channel)
+2. Keep designs simple - they need to read at 22px
+3. Use bold shapes with good contrast
+4. Test at small sizes before finalizing
+5. All layers should be merged/flattened before saving
+
+Tools you can use:
+- Photoshop
+- GIMP (free)
+- Paint.NET (free, Windows)
+- Figma (free, web-based)
+- Affinity Designer
+
+For AI-generated images:
+- Create at high resolution (512+ px)
+- Remove background
+- Resize down to needed sizes
+- Ensure edges are clean
+
+
+================================================================================
+AFTER CREATING IMAGES
+================================================================================
+
+Once you've created the images and placed them in Textures/, let me know
+and I'll update the Icons XML files to reference your custom assets instead
+of the fallback game icons.

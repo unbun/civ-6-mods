@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- New York Civilization Definition -->
+<GameData>
+	<!-- Define Types -->
+	<Types>
+		<Row Type="CIVILIZATION_NEW_YORK" Kind="KIND_CIVILIZATION"/>
+	</Types>
+
+	<!-- Define the Civilization -->
+	<Civilizations>
+		<Row>
+			<CivilizationType>CIVILIZATION_NEW_YORK</CivilizationType>
+			<Name>LOC_CIVILIZATION_NEW_YORK_NAME</Name>
+			<Description>LOC_CIVILIZATION_NEW_YORK_DESCRIPTION</Description>
+			<Adjective>LOC_CIVILIZATION_NEW_YORK_ADJECTIVE</Adjective>
+			<StartingCivilizationLevelType>CIVILIZATION_LEVEL_FULL_CIV</StartingCivilizationLevelType>
+			<RandomCityNameDepth>0</RandomCityNameDepth>
+			<Ethnicity>ETHNICITY_EURO</Ethnicity>
+		</Row>
+	</Civilizations>
+
+	<!-- City Names - Using SortIndex for explicit ordering -->
+	<!-- Capital is set via CapitalName in CivilizationLeaders, but we still list it -->
+	<CityNames>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" CityName="LOC_CITY_NAME_NEW_YORK_ALBANY" SortIndex="-100"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" CityName="LOC_CITY_NAME_NEW_YORK_CITY" SortIndex="-99"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" CityName="LOC_CITY_NAME_NEW_YORK_BUFFALO" SortIndex="-98"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" CityName="LOC_CITY_NAME_NEW_YORK_ROCHESTER" SortIndex="-97"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" CityName="LOC_CITY_NAME_NEW_YORK_SYRACUSE" SortIndex="-96"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" CityName="LOC_CITY_NAME_NEW_YORK_SCHENECTADY" SortIndex="-95"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" CityName="LOC_CITY_NAME_NEW_YORK_TROY" SortIndex="-94"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" CityName="LOC_CITY_NAME_NEW_YORK_YONKERS" SortIndex="-93"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" CityName="LOC_CITY_NAME_NEW_YORK_BINGHAMTON" SortIndex="-92"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" CityName="LOC_CITY_NAME_NEW_YORK_SLEEPY_HOLLOW" SortIndex="-91"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" CityName="LOC_CITY_NAME_NEW_YORK_UTICA" SortIndex="-90"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" CityName="LOC_CITY_NAME_NEW_YORK_MOUNT_VERNON" SortIndex="-89"/>
+	</CityNames>
+
+	<!-- Start Bias: Rivers, Lakes, Plains -->
+	<StartBiasTerrains>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" TerrainType="TERRAIN_PLAINS" Tier="2"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" TerrainType="TERRAIN_PLAINS_HILLS" Tier="3"/>
+	</StartBiasTerrains>
+
+	<StartBiasRivers>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" Tier="1"/>
+	</StartBiasRivers>
+
+	<!-- Note: Lakes are terrain-based in Civ 6, not features. Using floodplains instead for Erie Canal theme -->
+	<StartBiasFeatures>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" FeatureType="FEATURE_FLOODPLAINS" Tier="3"/>
+	</StartBiasFeatures>
+
+	<!-- Civilization Traits -->
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" TraitType="TRAIT_CIVILIZATION_EMPIRE_STATE"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" TraitType="TRAIT_CIVILIZATION_UNIT_SAL_MULE"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" TraitType="TRAIT_CIVILIZATION_UNIT_KNICKS_FAN"/>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" TraitType="TRAIT_CIVILIZATION_BUILDING_THE_EGG"/>
+	</CivilizationTraits>
+</GameData>

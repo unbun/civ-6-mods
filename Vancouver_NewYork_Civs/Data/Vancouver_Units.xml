@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vancouver Unique Unit: Canucks Fan (replaces Warrior) -->
+<GameData>
+	<!-- Define Types -->
+	<Types>
+		<Row Type="UNIT_VANCOUVER_CANUCKS_FAN" Kind="KIND_UNIT"/>
+		<Row Type="ABILITY_CANUCKS_FAN_RIOT" Kind="KIND_ABILITY"/>
+	</Types>
+
+	<!-- Define the Unit -->
+	<Units>
+		<Row>
+			<UnitType>UNIT_VANCOUVER_CANUCKS_FAN</UnitType>
+			<Name>LOC_UNIT_VANCOUVER_CANUCKS_FAN_NAME</Name>
+			<Description>LOC_UNIT_VANCOUVER_CANUCKS_FAN_DESCRIPTION</Description>
+			<TraitType>TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN</TraitType>
+			<BaseMoves>2</BaseMoves>
+			<Combat>20</Combat>
+			<Cost>40</Cost>
+			<Maintenance>0</Maintenance>
+			<BaseSightRange>2</BaseSightRange>
+			<Domain>DOMAIN_LAND</Domain>
+			<FormationClass>FORMATION_CLASS_LAND_COMBAT</FormationClass>
+			<PromotionClass>PROMOTION_CLASS_MELEE</PromotionClass>
+			<AdvisorType>ADVISOR_CONQUEST</AdvisorType>
+			<PurchaseYield>YIELD_GOLD</PurchaseYield>
+		</Row>
+	</Units>
+
+	<!-- Unit Replaces Warrior -->
+	<UnitReplaces>
+		<Row CivUniqueUnitType="UNIT_VANCOUVER_CANUCKS_FAN" ReplacesUnitType="UNIT_WARRIOR"/>
+	</UnitReplaces>
+
+	<!-- Unit Abilities -->
+	<UnitAbilities>
+		<Row>
+			<UnitAbilityType>ABILITY_CANUCKS_FAN_RIOT</UnitAbilityType>
+			<Name>LOC_ABILITY_CANUCKS_FAN_RIOT_NAME</Name>
+			<Description>LOC_ABILITY_CANUCKS_FAN_RIOT_DESCRIPTION</Description>
+		</Row>
+	</UnitAbilities>
+
+	<!-- Link ability to unit -->
+	<UnitAbilityModifiers>
+		<Row UnitAbilityType="ABILITY_CANUCKS_FAN_RIOT" ModifierId="CANUCKS_FAN_SELF_DAMAGE"/>
+	</UnitAbilityModifiers>
+
+	<TypeTags>
+		<Row Type="ABILITY_CANUCKS_FAN_RIOT" Tag="CLASS_VANCOUVER_CANUCKS_FAN"/>
+	</TypeTags>
+
+	<Tags>
+		<Row Tag="CLASS_VANCOUVER_CANUCKS_FAN" Vocabulary="ABILITY_CLASS"/>
+	</Tags>
+
+	<!-- Note: The pillaging behavior is complex and would require Lua scripting.
+	     For now, the Canucks Fan has slightly higher combat but with a self-damage mechanic
+	     when garrisoned to represent the "attacks the city" flavor -->
+	<Modifiers>
+		<Row>
+			<ModifierId>CANUCKS_FAN_SELF_DAMAGE</ModifierId>
+			<ModifierType>MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH</ModifierType>
+		</Row>
+	</Modifiers>
+
+	<ModifierArguments>
+		<Row ModifierId="CANUCKS_FAN_SELF_DAMAGE" Name="Amount" Value="2"/>
+	</ModifierArguments>
+</GameData>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- New York Configuration for Civilization Selection Screen -->
+<GameData>
+	<Players>
+		<!-- Standard/Vanilla -->
+		<Row>
+			<Domain>Players:StandardPlayers</Domain>
+			<CivilizationType>CIVILIZATION_NEW_YORK</CivilizationType>
+			<LeaderType>LEADER_ALEXANDER_HAMILTON</LeaderType>
+			<CivilizationName>LOC_CIVILIZATION_NEW_YORK_NAME</CivilizationName>
+			<CivilizationIcon>ICON_CIVILIZATION_NEW_YORK</CivilizationIcon>
+			<LeaderName>LOC_LEADER_ALEXANDER_HAMILTON_NAME</LeaderName>
+			<LeaderIcon>ICON_LEADER_ALEXANDER_HAMILTON</LeaderIcon>
+			<CivilizationAbilityName>LOC_TRAIT_CIVILIZATION_EMPIRE_STATE_NAME</CivilizationAbilityName>
+			<CivilizationAbilityDescription>LOC_TRAIT_CIVILIZATION_EMPIRE_STATE_DESCRIPTION</CivilizationAbilityDescription>
+			<CivilizationAbilityIcon>ICON_CIVILIZATION_NEW_YORK</CivilizationAbilityIcon>
+			<LeaderAbilityName>LOC_TRAIT_LEADER_FEDERALIST_PAPERS_NAME</LeaderAbilityName>
+			<LeaderAbilityDescription>LOC_TRAIT_LEADER_FEDERALIST_PAPERS_DESCRIPTION</LeaderAbilityDescription>
+			<LeaderAbilityIcon>ICON_LEADER_ALEXANDER_HAMILTON</LeaderAbilityIcon>
+			<Portrait>ICON_LEADER_ALEXANDER_HAMILTON</Portrait>
+			<PortraitBackground>LEADER_TEDDY_ROOSEVELT_BACKGROUND</PortraitBackground>
+		</Row>
+		<!-- Rise and Fall -->
+		<Row>
+			<Domain>Players:Expansion1_Players</Domain>
+			<CivilizationType>CIVILIZATION_NEW_YORK</CivilizationType>
+			<LeaderType>LEADER_ALEXANDER_HAMILTON</LeaderType>
+			<CivilizationName>LOC_CIVILIZATION_NEW_YORK_NAME</CivilizationName>
+			<CivilizationIcon>ICON_CIVILIZATION_NEW_YORK</CivilizationIcon>
+			<LeaderName>LOC_LEADER_ALEXANDER_HAMILTON_NAME</LeaderName>
+			<LeaderIcon>ICON_LEADER_ALEXANDER_HAMILTON</LeaderIcon>
+			<CivilizationAbilityName>LOC_TRAIT_CIVILIZATION_EMPIRE_STATE_NAME</CivilizationAbilityName>
+			<CivilizationAbilityDescription>LOC_TRAIT_CIVILIZATION_EMPIRE_STATE_DESCRIPTION</CivilizationAbilityDescription>
+			<CivilizationAbilityIcon>ICON_CIVILIZATION_NEW_YORK</CivilizationAbilityIcon>
+			<LeaderAbilityName>LOC_TRAIT_LEADER_FEDERALIST_PAPERS_NAME</LeaderAbilityName>
+			<LeaderAbilityDescription>LOC_TRAIT_LEADER_FEDERALIST_PAPERS_DESCRIPTION</LeaderAbilityDescription>
+			<LeaderAbilityIcon>ICON_LEADER_ALEXANDER_HAMILTON</LeaderAbilityIcon>
+			<Portrait>ICON_LEADER_ALEXANDER_HAMILTON</Portrait>
+			<PortraitBackground>LEADER_TEDDY_ROOSEVELT_BACKGROUND</PortraitBackground>
+		</Row>
+		<!-- Gathering Storm -->
+		<Row>
+			<Domain>Players:Expansion2_Players</Domain>
+			<CivilizationType>CIVILIZATION_NEW_YORK</CivilizationType>
+			<LeaderType>LEADER_ALEXANDER_HAMILTON</LeaderType>
+			<CivilizationName>LOC_CIVILIZATION_NEW_YORK_NAME</CivilizationName>
+			<CivilizationIcon>ICON_CIVILIZATION_NEW_YORK</CivilizationIcon>
+			<LeaderName>LOC_LEADER_ALEXANDER_HAMILTON_NAME</LeaderName>
+			<LeaderIcon>ICON_LEADER_ALEXANDER_HAMILTON</LeaderIcon>
+			<CivilizationAbilityName>LOC_TRAIT_CIVILIZATION_EMPIRE_STATE_NAME</CivilizationAbilityName>
+			<CivilizationAbilityDescription>LOC_TRAIT_CIVILIZATION_EMPIRE_STATE_DESCRIPTION</CivilizationAbilityDescription>
+			<CivilizationAbilityIcon>ICON_CIVILIZATION_NEW_YORK</CivilizationAbilityIcon>
+			<LeaderAbilityName>LOC_TRAIT_LEADER_FEDERALIST_PAPERS_NAME</LeaderAbilityName>
+			<LeaderAbilityDescription>LOC_TRAIT_LEADER_FEDERALIST_PAPERS_DESCRIPTION</LeaderAbilityDescription>
+			<LeaderAbilityIcon>ICON_LEADER_ALEXANDER_HAMILTON</LeaderAbilityIcon>
+			<Portrait>ICON_LEADER_ALEXANDER_HAMILTON</Portrait>
+			<PortraitBackground>LEADER_TEDDY_ROOSEVELT_BACKGROUND</PortraitBackground>
+		</Row>
+	</Players>
+
+	<PlayerItems>
+		<!-- Standard -->
+		<Row>
+			<Domain>Players:StandardPlayers</Domain>
+			<CivilizationType>CIVILIZATION_NEW_YORK</CivilizationType>
+			<LeaderType>LEADER_ALEXANDER_HAMILTON</LeaderType>
+			<Type>UNIT_NEW_YORK_SAL_MULE</Type>
+			<Name>LOC_UNIT_NEW_YORK_SAL_MULE_NAME</Name>
+			<Description>LOC_UNIT_NEW_YORK_SAL_MULE_DESCRIPTION</Description>
+			<Icon>ICON_UNIT_NEW_YORK_SAL_MULE</Icon>
+			<SortIndex>10</SortIndex>
+		</Row>
+		<Row>
+			<Domain>Players:StandardPlayers</Domain>
+			<CivilizationType>CIVILIZATION_NEW_YORK</CivilizationType>
+			<LeaderType>LEADER_ALEXANDER_HAMILTON</LeaderType>
+			<Type>BUILDING_THE_EGG</Type>
+			<Name>LOC_BUILDING_THE_EGG_NAME</Name>
+			<Description>LOC_BUILDING_THE_EGG_DESCRIPTION</Description>
+			<Icon>ICON_BUILDING_THE_EGG</Icon>
+			<SortIndex>20</SortIndex>
+		</Row>
+		<!-- Rise and Fall -->
+		<Row>
+			<Domain>Players:Expansion1_Players</Domain>
+			<CivilizationType>CIVILIZATION_NEW_YORK</CivilizationType>
+			<LeaderType>LEADER_ALEXANDER_HAMILTON</LeaderType>
+			<Type>UNIT_NEW_YORK_SAL_MULE</Type>
+			<Name>LOC_UNIT_NEW_YORK_SAL_MULE_NAME</Name>
+			<Description>LOC_UNIT_NEW_YORK_SAL_MULE_DESCRIPTION</Description>
+			<Icon>ICON_UNIT_NEW_YORK_SAL_MULE</Icon>
+			<SortIndex>10</SortIndex>
+		</Row>
+		<Row>
+			<Domain>Players:Expansion1_Players</Domain>
+			<CivilizationType>CIVILIZATION_NEW_YORK</CivilizationType>
+			<LeaderType>LEADER_ALEXANDER_HAMILTON</LeaderType>
+			<Type>BUILDING_THE_EGG</Type>
+			<Name>LOC_BUILDING_THE_EGG_NAME</Name>
+			<Description>LOC_BUILDING_THE_EGG_DESCRIPTION</Description>
+			<Icon>ICON_BUILDING_THE_EGG</Icon>
+			<SortIndex>20</SortIndex>
+		</Row>
+		<!-- Gathering Storm -->
+		<Row>
+			<Domain>Players:Expansion2_Players</Domain>
+			<CivilizationType>CIVILIZATION_NEW_YORK</CivilizationType>
+			<LeaderType>LEADER_ALEXANDER_HAMILTON</LeaderType>
+			<Type>UNIT_NEW_YORK_SAL_MULE</Type>
+			<Name>LOC_UNIT_NEW_YORK_SAL_MULE_NAME</Name>
+			<Description>LOC_UNIT_NEW_YORK_SAL_MULE_DESCRIPTION</Description>
+			<Icon>ICON_UNIT_NEW_YORK_SAL_MULE</Icon>
+			<SortIndex>10</SortIndex>
+		</Row>
+		<Row>
+			<Domain>Players:Expansion2_Players</Domain>
+			<CivilizationType>CIVILIZATION_NEW_YORK</CivilizationType>
+			<LeaderType>LEADER_ALEXANDER_HAMILTON</LeaderType>
+			<Type>BUILDING_THE_EGG</Type>
+			<Name>LOC_BUILDING_THE_EGG_NAME</Name>
+			<Description>LOC_BUILDING_THE_EGG_DESCRIPTION</Description>
+			<Icon>ICON_BUILDING_THE_EGG</Icon>
+			<SortIndex>20</SortIndex>
+		</Row>
+	</PlayerItems>
+</GameData>

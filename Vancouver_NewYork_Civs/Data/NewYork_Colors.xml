@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- New York Civilization Colors: Blue and Orange (Classic NY colors) -->
+<GameData>
+	<!-- Define Colors using Color attribute (RGBA format) -->
+	<Colors>
+		<Row Type="COLOR_PLAYER_NEW_YORK_PRIMARY" Color="0,70,135,255"/>
+		<Row Type="COLOR_PLAYER_NEW_YORK_SECONDARY" Color="255,119,0,255"/>
+	</Colors>
+
+	<!-- Player Colors - Type must match the LEADER type -->
+	<PlayerColors>
+		<Row Type="LEADER_ALEXANDER_HAMILTON" Usage="Unique" PrimaryColor="COLOR_PLAYER_NEW_YORK_PRIMARY" SecondaryColor="COLOR_PLAYER_NEW_YORK_SECONDARY"/>
+	</PlayerColors>
+</GameData>

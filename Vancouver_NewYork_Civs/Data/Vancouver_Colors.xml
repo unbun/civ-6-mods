@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vancouver Civilization Colors: Blue and Green (Canucks colors) -->
+<GameData>
+	<!-- Define Colors using Color attribute (RGBA format) -->
+	<Colors>
+		<Row Type="COLOR_PLAYER_VANCOUVER_PRIMARY" Color="0,32,91,255"/>
+		<Row Type="COLOR_PLAYER_VANCOUVER_SECONDARY" Color="0,136,82,255"/>
+	</Colors>
+
+	<!-- Player Colors - Type must match the LEADER type -->
+	<PlayerColors>
+		<Row Type="LEADER_ROBERTO_LUONGO" Usage="Unique" PrimaryColor="COLOR_PLAYER_VANCOUVER_PRIMARY" SecondaryColor="COLOR_PLAYER_VANCOUVER_SECONDARY"/>
+	</PlayerColors>
+</GameData>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Alexander Hamilton Leader Definition -->
+<GameData>
+	<!-- Define Types -->
+	<Types>
+		<Row Type="LEADER_ALEXANDER_HAMILTON" Kind="KIND_LEADER"/>
+	</Types>
+
+	<!-- Define the Leader -->
+	<Leaders>
+		<Row>
+			<LeaderType>LEADER_ALEXANDER_HAMILTON</LeaderType>
+			<Name>LOC_LEADER_ALEXANDER_HAMILTON_NAME</Name>
+			<SceneLayers>4</SceneLayers>
+		</Row>
+	</Leaders>
+
+	<!-- Leader Traits -->
+	<LeaderTraits>
+		<Row LeaderType="LEADER_ALEXANDER_HAMILTON" TraitType="TRAIT_LEADER_FEDERALIST_PAPERS"/>
+	</LeaderTraits>
+
+	<!-- Link Leader to Civilization -->
+	<CivilizationLeaders>
+		<Row CivilizationType="CIVILIZATION_NEW_YORK" LeaderType="LEADER_ALEXANDER_HAMILTON" CapitalName="LOC_CITY_NAME_NEW_YORK_ALBANY"/>
+	</CivilizationLeaders>
+
+	<!-- AI Agenda -->
+	<HistoricalAgendas>
+		<Row LeaderType="LEADER_ALEXANDER_HAMILTON" AgendaType="AGENDA_STANDING_ARMY"/>
+	</HistoricalAgendas>
+
+	<!-- Leader Quotes -->
+	<LeaderQuotes>
+		<Row LeaderType="LEADER_ALEXANDER_HAMILTON" Quote="LOC_LEADER_ALEXANDER_HAMILTON_QUOTE"/>
+	</LeaderQuotes>
+
+	<!-- Custom leader portrait and Albany skyline background -->
+	<LoadingInfo>
+		<Row LeaderType="LEADER_ALEXANDER_HAMILTON" ForegroundImage="LEADER_ALEXANDER_HAMILTON_NEUTRAL" BackgroundImage="LEADER_HAMILTON_BACKGROUND" PlayDawnOfManAudio="false"/>
+	</LoadingInfo>
+</GameData>

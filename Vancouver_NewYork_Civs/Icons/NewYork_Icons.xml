@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- New York Icon Definitions - Using DDS Format -->
+<GameData>
+	<IconTextureAtlases>
+		<!-- Civilization Icons -->
+		<Row Name="ICON_ATLAS_CIVILIZATION_NEW_YORK" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_NEW_YORK_256.dds"/>
+		<Row Name="ICON_ATLAS_CIVILIZATION_NEW_YORK" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_NEW_YORK_80.dds"/>
+		<Row Name="ICON_ATLAS_CIVILIZATION_NEW_YORK" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_NEW_YORK_64.dds"/>
+		<Row Name="ICON_ATLAS_CIVILIZATION_NEW_YORK" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_NEW_YORK_50.dds"/>
+		<Row Name="ICON_ATLAS_CIVILIZATION_NEW_YORK" IconSize="48" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_NEW_YORK_48.dds"/>
+		<Row Name="ICON_ATLAS_CIVILIZATION_NEW_YORK" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_NEW_YORK_45.dds"/>
+		<Row Name="ICON_ATLAS_CIVILIZATION_NEW_YORK" IconSize="44" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_NEW_YORK_44.dds"/>
+		<Row Name="ICON_ATLAS_CIVILIZATION_NEW_YORK" IconSize="36" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_NEW_YORK_36.dds"/>
+		<Row Name="ICON_ATLAS_CIVILIZATION_NEW_YORK" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_NEW_YORK_32.dds"/>
+		<Row Name="ICON_ATLAS_CIVILIZATION_NEW_YORK" IconSize="30" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_NEW_YORK_30.dds"/>
+		<Row Name="ICON_ATLAS_CIVILIZATION_NEW_YORK" IconSize="22" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_NEW_YORK_22.dds"/>
+
+		<!-- Leader Icons (small icons for UI) -->
+		<Row Name="ICON_ATLAS_LEADER_ALEXANDER_HAMILTON" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ALEXANDER_HAMILTON_256.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_ALEXANDER_HAMILTON" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ALEXANDER_HAMILTON_80.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_ALEXANDER_HAMILTON" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ALEXANDER_HAMILTON_64.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_ALEXANDER_HAMILTON" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ALEXANDER_HAMILTON_55.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_ALEXANDER_HAMILTON" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ALEXANDER_HAMILTON_50.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_ALEXANDER_HAMILTON" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ALEXANDER_HAMILTON_45.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_ALEXANDER_HAMILTON" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ALEXANDER_HAMILTON_32.dds"/>
+
+		<!-- Leader Portrait for leader selection screen -->
+		<Row Name="LEADER_ALEXANDER_HAMILTON_NEUTRAL" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ALEXANDER_HAMILTON_256.dds"/>
+		<Row Name="LEADER_ALEXANDER_HAMILTON_NEUTRAL" IconSize="214" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ALEXANDER_HAMILTON_214.dds"/>
+		<Row Name="LEADER_ALEXANDER_HAMILTON_NEUTRAL" IconSize="170" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ALEXANDER_HAMILTON_170.dds"/>
+		<Row Name="LEADER_ALEXANDER_HAMILTON_NEUTRAL" IconSize="128" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ALEXANDER_HAMILTON_128.dds"/>
+		<Row Name="LEADER_ALEXANDER_HAMILTON_NEUTRAL" IconSize="95" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ALEXANDER_HAMILTON_95.dds"/>
+		<Row Name="LEADER_ALEXANDER_HAMILTON_NEUTRAL" IconSize="70" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ALEXANDER_HAMILTON_70.dds"/>
+		<Row Name="LEADER_ALEXANDER_HAMILTON_NEUTRAL" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ALEXANDER_HAMILTON_50.dds"/>
+		<Row Name="LEADER_ALEXANDER_HAMILTON_NEUTRAL" IconSize="38" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ALEXANDER_HAMILTON_38.dds"/>
+
+		<!-- Leader Background (Albany skyline) -->
+		<Row Name="LEADER_HAMILTON_BACKGROUND" IconSize="1024" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_HAMILTON_BACKGROUND.dds"/>
+
+		<!-- Leader Fallback Portrait for 2D Leader Framework -->
+		<Row Name="FALLBACK_NEUTRAL_LEADER_ALEXANDER_HAMILTON" IconSize="1024" IconsPerRow="1" IconsPerColumn="1" Filename="FALLBACK_NEUTRAL_LEADER_ALEXANDER_HAMILTON.dds"/>
+		<Row Name="LEADER_ALEXANDER_HAMILTON_NEUTRAL_FALLBACK" IconSize="1024" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ALEXANDER_HAMILTON_NEUTRAL.dds"/>
+
+		<!-- Unit Icons - Sal the Mule -->
+		<Row Name="ICON_ATLAS_UNIT_NEW_YORK_SAL_MULE" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_NEW_YORK_SAL_MULE_256.dds"/>
+		<Row Name="ICON_ATLAS_UNIT_NEW_YORK_SAL_MULE" IconSize="200" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_NEW_YORK_SAL_MULE_200.dds"/>
+		<Row Name="ICON_ATLAS_UNIT_NEW_YORK_SAL_MULE" IconSize="95" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_NEW_YORK_SAL_MULE_95.dds"/>
+		<Row Name="ICON_ATLAS_UNIT_NEW_YORK_SAL_MULE" IconSize="70" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_NEW_YORK_SAL_MULE_70.dds"/>
+		<Row Name="ICON_ATLAS_UNIT_NEW_YORK_SAL_MULE" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_NEW_YORK_SAL_MULE_50.dds"/>
+		<Row Name="ICON_ATLAS_UNIT_NEW_YORK_SAL_MULE" IconSize="38" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_NEW_YORK_SAL_MULE_38.dds"/>
+
+		<!-- Unit Icons - Knicks Fan -->
+		<Row Name="ICON_ATLAS_UNIT_NEW_YORK_KNICKS_FAN" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_NEW_YORK_KNICKS_FAN_256.dds"/>
+		<Row Name="ICON_ATLAS_UNIT_NEW_YORK_KNICKS_FAN" IconSize="200" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_NEW_YORK_KNICKS_FAN_200.dds"/>
+		<Row Name="ICON_ATLAS_UNIT_NEW_YORK_KNICKS_FAN" IconSize="95" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_NEW_YORK_KNICKS_FAN_95.dds"/>
+		<Row Name="ICON_ATLAS_UNIT_NEW_YORK_KNICKS_FAN" IconSize="70" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_NEW_YORK_KNICKS_FAN_70.dds"/>
+		<Row Name="ICON_ATLAS_UNIT_NEW_YORK_KNICKS_FAN" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_NEW_YORK_KNICKS_FAN_50.dds"/>
+		<Row Name="ICON_ATLAS_UNIT_NEW_YORK_KNICKS_FAN" IconSize="38" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_NEW_YORK_KNICKS_FAN_38.dds"/>
+
+		<!-- Building Icons -->
+		<Row Name="ICON_ATLAS_BUILDING_THE_EGG" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_THE_EGG_256.dds"/>
+		<Row Name="ICON_ATLAS_BUILDING_THE_EGG" IconSize="128" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_THE_EGG_128.dds"/>
+		<Row Name="ICON_ATLAS_BUILDING_THE_EGG" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_THE_EGG_80.dds"/>
+		<Row Name="ICON_ATLAS_BUILDING_THE_EGG" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_THE_EGG_50.dds"/>
+		<Row Name="ICON_ATLAS_BUILDING_THE_EGG" IconSize="38" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_THE_EGG_38.dds"/>
+		<Row Name="ICON_ATLAS_BUILDING_THE_EGG" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_BUILDING_THE_EGG_32.dds"/>
+	</IconTextureAtlases>
+
+	<IconDefinitions>
+		<Row Name="ICON_CIVILIZATION_NEW_YORK" Atlas="ICON_ATLAS_CIVILIZATION_NEW_YORK" Index="0"/>
+		<Row Name="ICON_LEADER_ALEXANDER_HAMILTON" Atlas="ICON_ATLAS_LEADER_ALEXANDER_HAMILTON" Index="0"/>
+		<Row Name="ICON_UNIT_NEW_YORK_SAL_MULE" Atlas="ICON_ATLAS_UNIT_NEW_YORK_SAL_MULE" Index="0"/>
+		<Row Name="ICON_UNIT_NEW_YORK_KNICKS_FAN" Atlas="ICON_ATLAS_UNIT_NEW_YORK_KNICKS_FAN" Index="0"/>
+		<Row Name="ICON_BUILDING_THE_EGG" Atlas="ICON_ATLAS_BUILDING_THE_EGG" Index="0"/>
+		<Row Name="LEADER_ALEXANDER_HAMILTON_NEUTRAL" Atlas="LEADER_ALEXANDER_HAMILTON_NEUTRAL" Index="0"/>
+		<Row Name="LEADER_HAMILTON_BACKGROUND" Atlas="LEADER_HAMILTON_BACKGROUND" Index="0"/>
+		<Row Name="FALLBACK_NEUTRAL_LEADER_ALEXANDER_HAMILTON" Atlas="FALLBACK_NEUTRAL_LEADER_ALEXANDER_HAMILTON" Index="0"/>
+		<Row Name="LEADER_ALEXANDER_HAMILTON_NEUTRAL_FALLBACK" Atlas="LEADER_ALEXANDER_HAMILTON_NEUTRAL_FALLBACK" Index="0"/>
+	</IconDefinitions>
+</GameData>

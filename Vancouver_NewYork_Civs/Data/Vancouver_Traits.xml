@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vancouver Traits and Modifiers -->
+<GameData>
+	<!-- Define Trait Types -->
+	<Types>
+		<Row Type="TRAIT_CIVILIZATION_BEAUTIFUL_BC" Kind="KIND_TRAIT"/>
+		<Row Type="TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN" Kind="KIND_TRAIT"/>
+		<Row Type="TRAIT_CIVILIZATION_IMPROVEMENT_TOTEM_POLE" Kind="KIND_TRAIT"/>
+		<Row Type="TRAIT_LEADER_CAPTAIN_FROM_CREASE" Kind="KIND_TRAIT"/>
+	</Types>
+
+	<!-- Define Traits -->
+	<Traits>
+		<Row TraitType="TRAIT_CIVILIZATION_BEAUTIFUL_BC" Name="LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_NAME" Description="LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_DESCRIPTION"/>
+		<Row TraitType="TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN" Name="LOC_TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN_NAME" Description="LOC_TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN_DESCRIPTION"/>
+		<Row TraitType="TRAIT_CIVILIZATION_IMPROVEMENT_TOTEM_POLE" Name="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_TOTEM_POLE_NAME" Description="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_TOTEM_POLE_DESCRIPTION"/>
+		<Row TraitType="TRAIT_LEADER_CAPTAIN_FROM_CREASE" Name="LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_NAME" Description="LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_DESCRIPTION"/>
+	</Traits>
+
+	<!-- Beautiful BC Modifiers: +100% tourism from ski resorts, seaside resorts, totem poles, national parks. -2 Housing in all cities -->
+
+	<!-- Attach modifiers to the trait -->
+	<TraitModifiers>
+		<!-- Housing Penalty -->
+		<Row TraitType="TRAIT_CIVILIZATION_BEAUTIFUL_BC" ModifierId="BEAUTIFUL_BC_HOUSING_PENALTY"/>
+		<!-- Tourism Bonuses (doubled for specific improvements) -->
+		<Row TraitType="TRAIT_CIVILIZATION_BEAUTIFUL_BC" ModifierId="BEAUTIFUL_BC_SKI_RESORT_TOURISM"/>
+		<Row TraitType="TRAIT_CIVILIZATION_BEAUTIFUL_BC" ModifierId="BEAUTIFUL_BC_SEASIDE_RESORT_TOURISM"/>
+		<Row TraitType="TRAIT_CIVILIZATION_BEAUTIFUL_BC" ModifierId="BEAUTIFUL_BC_NATIONAL_PARK_TOURISM"/>
+		<!-- Captain from the Crease: Defensive bonuses -->
+		<Row TraitType="TRAIT_LEADER_CAPTAIN_FROM_CREASE" ModifierId="CAPTAIN_CREASE_DEFENSE_BONUS"/>
+		<Row TraitType="TRAIT_LEADER_CAPTAIN_FROM_CREASE" ModifierId="CAPTAIN_CREASE_CITY_HEAL"/>
+	</TraitModifiers>
+
+	<!-- Define the Modifiers -->
+	<Modifiers>
+		<!-- -2 Housing in all cities -->
+		<Row>
+			<ModifierId>BEAUTIFUL_BC_HOUSING_PENALTY</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_POLICY_HOUSING</ModifierType>
+		</Row>
+
+		<!-- +2 Culture in all cities -->
+		<Row>
+			<ModifierId>BEAUTIFUL_BC_SKI_RESORT_TOURISM</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_CITY_YIELD_CHANGE</ModifierType>
+		</Row>
+
+		<!-- +2 Gold in all cities -->
+		<Row>
+			<ModifierId>BEAUTIFUL_BC_SEASIDE_RESORT_TOURISM</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_CITY_YIELD_CHANGE</ModifierType>
+		</Row>
+
+		<!-- +1 Appeal in all cities -->
+		<Row>
+			<ModifierId>BEAUTIFUL_BC_NATIONAL_PARK_TOURISM</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_CITY_APPEAL</ModifierType>
+		</Row>
+
+		<!-- Captain from the Crease: +5 Combat Strength when defending -->
+		<Row>
+			<ModifierId>CAPTAIN_CREASE_DEFENSE_BONUS</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_UNITS_GRANT_ABILITY</ModifierType>
+		</Row>
+
+		<!-- Captain from the Crease: Cities heal faster -->
+		<Row>
+			<ModifierId>CAPTAIN_CREASE_CITY_HEAL</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_CITY_HEALING</ModifierType>
+		</Row>
+	</Modifiers>
+
+	<!-- Modifier Arguments -->
+	<ModifierArguments>
+		<!-- Housing Penalty: -2 -->
+		<Row ModifierId="BEAUTIFUL_BC_HOUSING_PENALTY" Name="Amount" Value="-2"/>
+
+		<!-- Culture bonus -->
+		<Row ModifierId="BEAUTIFUL_BC_SKI_RESORT_TOURISM" Name="YieldType" Value="YIELD_CULTURE"/>
+		<Row ModifierId="BEAUTIFUL_BC_SKI_RESORT_TOURISM" Name="Amount" Value="2"/>
+
+		<!-- Gold bonus -->
+		<Row ModifierId="BEAUTIFUL_BC_SEASIDE_RESORT_TOURISM" Name="YieldType" Value="YIELD_GOLD"/>
+		<Row ModifierId="BEAUTIFUL_BC_SEASIDE_RESORT_TOURISM" Name="Amount" Value="2"/>
+
+		<!-- Appeal bonus -->
+		<Row ModifierId="BEAUTIFUL_BC_NATIONAL_PARK_TOURISM" Name="Amount" Value="1"/>
+
+		<!-- Captain from the Crease: Grant garrison ability -->
+		<Row ModifierId="CAPTAIN_CREASE_DEFENSE_BONUS" Name="AbilityType" Value="ABILITY_VANCOUVER_DEFENDER"/>
+
+		<!-- Captain from the Crease: +10 HP heal per turn -->
+		<Row ModifierId="CAPTAIN_CREASE_CITY_HEAL" Name="Amount" Value="10"/>
+	</ModifierArguments>
+
+	<!-- Define the defender ability -->
+	<Types>
+		<Row Type="ABILITY_VANCOUVER_DEFENDER" Kind="KIND_ABILITY"/>
+	</Types>
+
+	<Tags>
+		<Row Tag="CLASS_VANCOUVER_DEFENDER" Vocabulary="ABILITY_CLASS"/>
+	</Tags>
+
+	<TypeTags>
+		<Row Type="ABILITY_VANCOUVER_DEFENDER" Tag="CLASS_VANCOUVER_DEFENDER"/>
+	</TypeTags>
+
+	<UnitAbilities>
+		<Row UnitAbilityType="ABILITY_VANCOUVER_DEFENDER" Name="LOC_ABILITY_VANCOUVER_DEFENDER_NAME" Description="LOC_ABILITY_VANCOUVER_DEFENDER_DESCRIPTION"/>
+	</UnitAbilities>
+
+	<UnitAbilityModifiers>
+		<Row UnitAbilityType="ABILITY_VANCOUVER_DEFENDER" ModifierId="VANCOUVER_DEFENDER_COMBAT_BONUS"/>
+	</UnitAbilityModifiers>
+
+	<Modifiers>
+		<Row ModifierId="VANCOUVER_DEFENDER_COMBAT_BONUS" ModifierType="MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH"/>
+	</Modifiers>
+
+	<ModifierArguments>
+		<Row ModifierId="VANCOUVER_DEFENDER_COMBAT_BONUS" Name="Amount" Value="5"/>
+	</ModifierArguments>
+</GameData>

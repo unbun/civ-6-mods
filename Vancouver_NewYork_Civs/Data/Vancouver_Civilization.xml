@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vancouver Civilization Definition -->
+<GameData>
+	<!-- Define Types -->
+	<Types>
+		<Row Type="CIVILIZATION_VANCOUVER" Kind="KIND_CIVILIZATION"/>
+	</Types>
+
+	<!-- Define the Civilization -->
+	<Civilizations>
+		<Row>
+			<CivilizationType>CIVILIZATION_VANCOUVER</CivilizationType>
+			<Name>LOC_CIVILIZATION_VANCOUVER_NAME</Name>
+			<Description>LOC_CIVILIZATION_VANCOUVER_DESCRIPTION</Description>
+			<Adjective>LOC_CIVILIZATION_VANCOUVER_ADJECTIVE</Adjective>
+			<StartingCivilizationLevelType>CIVILIZATION_LEVEL_FULL_CIV</StartingCivilizationLevelType>
+			<RandomCityNameDepth>0</RandomCityNameDepth>
+			<Ethnicity>ETHNICITY_EURO</Ethnicity>
+		</Row>
+	</Civilizations>
+
+	<!-- City Names - Listed in founding order -->
+	<!-- Capital (Vancouver) is set in CivilizationLeaders but also included here -->
+	<!-- Cities are named in the order they appear in this list -->
+	<CityNames>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_VANCOUVER"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_BURNABY"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_NORTH_VANCOUVER"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_WEST_VANCOUVER"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_RICHMOND"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_SURREY"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_LANGLEY"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_DELTA"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_ABBOTSFORD"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_COQUITLAM"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_NEW_WESTMINSTER"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_CHILLIWACK"/>
+	</CityNames>
+
+	<!-- Start Bias: Mountains, Forests, Coast, Rivers, High Appeal -->
+	<StartBiasTerrains>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_COAST" Tier="2"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_GRASS_MOUNTAIN" Tier="3"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_PLAINS_MOUNTAIN" Tier="3"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_TUNDRA_MOUNTAIN" Tier="3"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_SNOW_MOUNTAIN" Tier="4"/>
+	</StartBiasTerrains>
+
+	<StartBiasFeatures>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" FeatureType="FEATURE_FOREST" Tier="2"/>
+	</StartBiasFeatures>
+
+	<StartBiasRivers>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" Tier="2"/>
+	</StartBiasRivers>
+
+	<!-- Civilization Traits -->
+	<CivilizationTraits>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" TraitType="TRAIT_CIVILIZATION_BEAUTIFUL_BC"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" TraitType="TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" TraitType="TRAIT_CIVILIZATION_IMPROVEMENT_TOTEM_POLE"/>
+	</CivilizationTraits>
+</GameData>

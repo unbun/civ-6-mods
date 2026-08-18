@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- New York Localization Text -->
+<GameData>
+	<LocalizedText>
+		<!-- Civilization -->
+		<Row Tag="LOC_CIVILIZATION_NEW_YORK_NAME" Language="en_US">
+			<Text>Upstate New York</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_NEW_YORK_DESCRIPTION" Language="en_US">
+			<Text>Upstate New York Empire</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_NEW_YORK_ADJECTIVE" Language="en_US">
+			<Text>Upstate New Yorker</Text>
+		</Row>
+
+		<!-- Leader -->
+		<Row Tag="LOC_LEADER_ALEXANDER_HAMILTON_NAME" Language="en_US">
+			<Text>Alexander Hamilton</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_ALEXANDER_HAMILTON_QUOTE" Language="en_US">
+			<Text>Those who stand for nothing fall for anything.</Text>
+		</Row>
+
+		<!-- Civilization Ability: Empire State -->
+		<Row Tag="LOC_TRAIT_CIVILIZATION_EMPIRE_STATE_NAME" Language="en_US">
+			<Text>Empire State</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_EMPIRE_STATE_DESCRIPTION" Language="en_US">
+			<Text>Your second city receives a free Monument and +3 Great Work slots. +50% [ICON_PRODUCTION] Production towards Canal districts.</Text>
+		</Row>
+
+		<!-- Leader Ability: Federalist Papers -->
+		<Row Tag="LOC_TRAIT_LEADER_FEDERALIST_PAPERS_NAME" Language="en_US">
+			<Text>Federalist Papers</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_FEDERALIST_PAPERS_DESCRIPTION" Language="en_US">
+			<Text>Start with free [ICON_TECHBOOSTED] Eurekas for Writing, Apprenticeship, and Printing, plus free [ICON_CIVICBOOSTED] Inspirations for Political Philosophy, Recorded History, Humanism, Ideology, and Suffrage.</Text>
+		</Row>
+
+		<!-- Unique Unit: Sal the Mule -->
+		<Row Tag="LOC_TRAIT_CIVILIZATION_UNIT_SAL_MULE_NAME" Language="en_US">
+			<Text>Sal the Mule</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_UNIT_SAL_MULE_DESCRIPTION" Language="en_US">
+			<Text>Unique trade unit that replaces the Trader with enhanced movement and gold bonuses.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_NEW_YORK_SAL_MULE_NAME" Language="en_US">
+			<Text>Sal the Mule</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_NEW_YORK_SAL_MULE_DESCRIPTION" Language="en_US">
+			<Text>New Yorker unique trade unit that replaces the Trader. +2 [ICON_MOVEMENT] Movement next to River tiles or Lake tiles. Domestic trade routes provide +3 [ICON_GOLD] Gold. Named after the famous mule of the Erie Canal.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAL_MULE_RIVER_NAME" Language="en_US">
+			<Text>Canal Navigator</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAL_MULE_RIVER_DESCRIPTION" Language="en_US">
+			<Text>+2 [ICON_MOVEMENT] Movement next to River tiles or Lake tiles.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAL_MULE_TRADE_NAME" Language="en_US">
+			<Text>Erie Canal Legacy</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAL_MULE_TRADE_DESCRIPTION" Language="en_US">
+			<Text>Domestic trade routes provide +3 [ICON_GOLD] Gold.</Text>
+		</Row>
+
+		<!-- Unique Unit: Knicks Fan -->
+		<Row Tag="LOC_TRAIT_CIVILIZATION_UNIT_KNICKS_FAN_NAME" Language="en_US">
+			<Text>Knicks Fan</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_UNIT_KNICKS_FAN_DESCRIPTION" Language="en_US">
+			<Text>Unique siege unit that replaces the Catapult with extended range and reduced upgrade costs.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_NEW_YORK_KNICKS_FAN_NAME" Language="en_US">
+			<Text>Knicks Fan</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_NEW_YORK_KNICKS_FAN_DESCRIPTION" Language="en_US">
+			<Text>New Yorker unique siege unit that replaces the Catapult. +1 Range. 53% reduced upgrade cost. Their decades of waiting for a championship makes them experts at the long game.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_KNICKS_FAN_RANGE_NAME" Language="en_US">
+			<Text>Madison Square Range</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_KNICKS_FAN_RANGE_DESCRIPTION" Language="en_US">
+			<Text>+1 Range. 53% reduced upgrade cost.</Text>
+		</Row>
+
+		<!-- Unique Building: The Egg -->
+		<Row Tag="LOC_TRAIT_CIVILIZATION_BUILDING_THE_EGG_NAME" Language="en_US">
+			<Text>The Egg</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_BUILDING_THE_EGG_DESCRIPTION" Language="en_US">
+			<Text>Unique building that replaces the Art Museum with additional great person generation.</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_THE_EGG_NAME" Language="en_US">
+			<Text>The Egg</Text>
+		</Row>
+		<Row Tag="LOC_BUILDING_THE_EGG_DESCRIPTION" Language="en_US">
+			<Text>A unique New Yorker building that replaces the Art Museum. Must be built adjacent to the City Center.[NEWLINE][NEWLINE]+2 [ICON_CULTURE] Culture[NEWLINE]+1 [ICON_CITIZEN] Citizen slot[NEWLINE]+1 [ICON_GREATWRITER] Great Writer point per turn[NEWLINE]+1 [ICON_GREATARTIST] Great Artist point per turn[NEWLINE]+1 [ICON_GREATMUSICIAN] Great Musician point per turn[NEWLINE]2 Great Works of Art slots[NEWLINE][NEWLINE]Inspired by the iconic performing arts venue in Albany.</Text>
+		</Row>
+
+		<!-- City Names (using unique tags to avoid conflicts with base game) -->
+		<Row Tag="LOC_CITY_NAME_NEW_YORK_ALBANY" Language="en_US">
+			<Text>Albany</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NEW_YORK_CITY" Language="en_US">
+			<Text>New York City</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NEW_YORK_BUFFALO" Language="en_US">
+			<Text>Buffalo</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NEW_YORK_ROCHESTER" Language="en_US">
+			<Text>Rochester</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NEW_YORK_SYRACUSE" Language="en_US">
+			<Text>Syracuse</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NEW_YORK_SCHENECTADY" Language="en_US">
+			<Text>Schenectady</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NEW_YORK_TROY" Language="en_US">
+			<Text>Troy</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NEW_YORK_YONKERS" Language="en_US">
+			<Text>Yonkers</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NEW_YORK_BINGHAMTON" Language="en_US">
+			<Text>Binghamton</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NEW_YORK_SLEEPY_HOLLOW" Language="en_US">
+			<Text>Sleepy Hollow</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NEW_YORK_UTICA" Language="en_US">
+			<Text>Utica</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_NEW_YORK_MOUNT_VERNON" Language="en_US">
+			<Text>Mount Vernon</Text>
+		</Row>
+	</LocalizedText>
+</GameData>

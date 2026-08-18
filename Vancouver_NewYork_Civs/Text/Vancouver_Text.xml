@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vancouver Localization Text -->
+<GameData>
+	<LocalizedText>
+		<!-- Civilization -->
+		<Row Tag="LOC_CIVILIZATION_VANCOUVER_NAME" Language="en_US">
+			<Text>Vancouver</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_VANCOUVER_DESCRIPTION" Language="en_US">
+			<Text>Vancouverite Empire</Text>
+		</Row>
+		<Row Tag="LOC_CIVILIZATION_VANCOUVER_ADJECTIVE" Language="en_US">
+			<Text>Vancouverite</Text>
+		</Row>
+
+		<!-- Leader -->
+		<Row Tag="LOC_LEADER_ROBERTO_LUONGO_NAME" Language="en_US">
+			<Text>Roberto Luongo</Text>
+		</Row>
+		<Row Tag="LOC_LEADER_ROBERTO_LUONGO_QUOTE" Language="en_US">
+			<Text>Bury it, don't carry it. That's what champions do.</Text>
+		</Row>
+
+		<!-- Civilization Ability: Beautiful BC -->
+		<Row Tag="LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_NAME" Language="en_US">
+			<Text>Beautiful BC</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_DESCRIPTION" Language="en_US">
+			<Text>+2 [ICON_CULTURE] Culture from Ski Resorts and Seaside Resorts. +2 [ICON_GOLD] Gold in all cities after Conservation. -2 [ICON_HOUSING] Housing in all cities.</Text>
+		</Row>
+
+		<!-- Leader Ability: Captain from the Crease -->
+		<Row Tag="LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_NAME" Language="en_US">
+			<Text>Captain from the Crease</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_DESCRIPTION" Language="en_US">
+			<Text>Units gain +5 [ICON_STRENGTH] Combat Strength when defending within your territory. Cities heal +10 HP per turn when under siege.</Text>
+		</Row>
+
+		<!-- Unique Unit: Canucks Fan -->
+		<Row Tag="LOC_TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN_NAME" Language="en_US">
+			<Text>Canucks Fan</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN_DESCRIPTION" Language="en_US">
+			<Text>Unique ancient era unit that replaces the Warrior.</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VANCOUVER_CANUCKS_FAN_NAME" Language="en_US">
+			<Text>Canucks Fan</Text>
+		</Row>
+		<Row Tag="LOC_UNIT_VANCOUVER_CANUCKS_FAN_DESCRIPTION" Language="en_US">
+			<Text>Vancouverite unique ancient era unit that replaces the Warrior. Has slightly higher [ICON_STRENGTH] Combat Strength but occasionally causes chaos in friendly territory. These passionate supporters bring energy and mayhem wherever they go.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_CANUCKS_FAN_RIOT_NAME" Language="en_US">
+			<Text>Riot Mode</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_CANUCKS_FAN_RIOT_DESCRIPTION" Language="en_US">
+			<Text>+2 [ICON_STRENGTH] Combat Strength. May cause unexpected incidents in friendly cities.</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_VANCOUVER_DEFENDER_NAME" Language="en_US">
+			<Text>Home Ice Advantage</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_VANCOUVER_DEFENDER_DESCRIPTION" Language="en_US">
+			<Text>+5 [ICON_STRENGTH] Combat Strength when defending.</Text>
+		</Row>
+
+		<!-- Unique Improvement: Totem Pole -->
+		<Row Tag="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_TOTEM_POLE_NAME" Language="en_US">
+			<Text>Totem Pole</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_TOTEM_POLE_DESCRIPTION" Language="en_US">
+			<Text>Unique improvement providing yields that increase through the civics tree.</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_TOTEM_POLE_NAME" Language="en_US">
+			<Text>Totem Pole</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_TOTEM_POLE_DESCRIPTION" Language="en_US">
+			<Text>Unlocks the Builder ability to construct a Totem Pole, unique to Vancouver.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food[NEWLINE]+1 [ICON_PRODUCTION] Production[NEWLINE]+1 [ICON_GOLD] Gold[NEWLINE]+1 [ICON_CULTURE] Culture[NEWLINE][NEWLINE]Extra yields as you advance through the Civics tree. Provides [ICON_TOURISM] Tourism equal to Appeal after researching Conservation. +1 [ICON_CULTURE] Culture from adjacent Forests. Unlocked with Sailing.</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_TOTEM_POLE_FOREST_ADJACENCY" Language="en_US">
+			<Text>+1 [ICON_CULTURE] Culture from each adjacent Forest.</Text>
+		</Row>
+
+		<!-- City Names (using unique tags to avoid conflicts with base game) -->
+		<Row Tag="LOC_CITY_NAME_VANCOUVER_VANCOUVER" Language="en_US">
+			<Text>Vancouver</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_VANCOUVER_BURNABY" Language="en_US">
+			<Text>Burnaby</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_VANCOUVER_NORTH_VANCOUVER" Language="en_US">
+			<Text>North Vancouver</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_VANCOUVER_WEST_VANCOUVER" Language="en_US">
+			<Text>West Vancouver</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_VANCOUVER_RICHMOND" Language="en_US">
+			<Text>Richmond</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_VANCOUVER_SURREY" Language="en_US">
+			<Text>Surrey</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_VANCOUVER_LANGLEY" Language="en_US">
+			<Text>Langley</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_VANCOUVER_DELTA" Language="en_US">
+			<Text>Delta</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_VANCOUVER_ABBOTSFORD" Language="en_US">
+			<Text>Abbotsford</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_VANCOUVER_COQUITLAM" Language="en_US">
+			<Text>Coquitlam</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_VANCOUVER_NEW_WESTMINSTER" Language="en_US">
+			<Text>New Westminster</Text>
+		</Row>
+		<Row Tag="LOC_CITY_NAME_VANCOUVER_CHILLIWACK" Language="en_US">
+			<Text>Chilliwack</Text>
+		</Row>
+	</LocalizedText>
+</GameData>
