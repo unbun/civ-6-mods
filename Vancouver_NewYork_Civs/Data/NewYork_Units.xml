@@ -45,7 +45,7 @@
 			<PromotionClass>PROMOTION_CLASS_HEAVY_CAVALRY</PromotionClass>
 			<AdvisorType>ADVISOR_CONQUEST</AdvisorType>
 			<PurchaseYield>YIELD_GOLD</PurchaseYield>
-			<PrereqTech>TECH_WHEEL</PrereqTech>
+			<PrereqTech>TECH_THE_WHEEL</PrereqTech>
 			<MustPurchase>false</MustPurchase>
 		</Row>
 	</Units>
