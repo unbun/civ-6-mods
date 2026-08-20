@@ -7,7 +7,7 @@
 			<Text>Upstate New York</Text>
 		</Row>
 		<Row Tag="LOC_CIVILIZATION_NEW_YORK_DESCRIPTION" Language="en_US">
-			<Text>Upstate New York Empire</Text>
+			<Text>The Empire State Empire</Text>
 		</Row>
 		<Row Tag="LOC_CIVILIZATION_NEW_YORK_ADJECTIVE" Language="en_US">
 			<Text>Upstate New Yorker</Text>
@@ -26,7 +26,7 @@
 			<Text>Empire State</Text>
 		</Row>
 		<Row Tag="LOC_TRAIT_CIVILIZATION_EMPIRE_STATE_DESCRIPTION" Language="en_US">
-			<Text>Your second city receives a free Monument and +3 Great Work slots. +50% [ICON_PRODUCTION] Production towards Canal districts.</Text>
+			<Text>Your capital city cannot have excess happiness. Your second city receives +2 [ICON_FOOD] Food and +2 [ICON_PRODUCTION] Production. +50% [ICON_PRODUCTION] Production towards Canal districts.</Text>
 		</Row>
 
 		<!-- Leader Ability: Federalist Papers -->
@@ -34,7 +34,7 @@
 			<Text>Federalist Papers</Text>
 		</Row>
 		<Row Tag="LOC_TRAIT_LEADER_FEDERALIST_PAPERS_DESCRIPTION" Language="en_US">
-			<Text>Start with free [ICON_TECHBOOSTED] Eurekas for Writing, Apprenticeship, and Printing, plus free [ICON_CIVICBOOSTED] Inspirations for Political Philosophy, Recorded History, Humanism, Ideology, and Suffrage.</Text>
+			<Text>Unlock Tier 3 Governments (Democracy, Fascism, Communism) with the Printing Press technology.</Text>
 		</Row>
 
 		<!-- Unique Unit: Sal the Mule -->
@@ -68,19 +68,19 @@
 			<Text>Knicks Fan</Text>
 		</Row>
 		<Row Tag="LOC_TRAIT_CIVILIZATION_UNIT_KNICKS_FAN_DESCRIPTION" Language="en_US">
-			<Text>Unique siege unit that replaces the Catapult with extended range and reduced upgrade costs.</Text>
+			<Text>Unique cavalry unit that replaces the Heavy Chariot with momentum-based combat bonuses.</Text>
 		</Row>
 		<Row Tag="LOC_UNIT_NEW_YORK_KNICKS_FAN_NAME" Language="en_US">
 			<Text>Knicks Fan</Text>
 		</Row>
 		<Row Tag="LOC_UNIT_NEW_YORK_KNICKS_FAN_DESCRIPTION" Language="en_US">
-			<Text>New Yorker unique siege unit that replaces the Catapult. +1 Range. 53% reduced upgrade cost. Their decades of waiting for a championship makes them experts at the long game.</Text>
+			<Text>New Yorker unique cavalry unit that replaces the Heavy Chariot. +5 [ICON_STRENGTH] Combat Strength for 10 turns after your civilization captures a city. -5 [ICON_STRENGTH] Combat Strength for 10 turns after losing a city. The emotional rollercoaster of fandom fuels their battlefield performance.</Text>
 		</Row>
-		<Row Tag="LOC_ABILITY_KNICKS_FAN_RANGE_NAME" Language="en_US">
-			<Text>Madison Square Range</Text>
+		<Row Tag="LOC_ABILITY_KNICKS_FAN_MOMENTUM_NAME" Language="en_US">
+			<Text>Playoff Momentum</Text>
 		</Row>
-		<Row Tag="LOC_ABILITY_KNICKS_FAN_RANGE_DESCRIPTION" Language="en_US">
-			<Text>+1 Range. 53% reduced upgrade cost.</Text>
+		<Row Tag="LOC_ABILITY_KNICKS_FAN_MOMENTUM_DESCRIPTION" Language="en_US">
+			<Text>+5 [ICON_STRENGTH] Combat Strength for 10 turns after capturing a city. -5 [ICON_STRENGTH] after losing a city.</Text>
 		</Row>
 
 		<!-- Unique Building: The Egg -->
@@ -88,13 +88,13 @@
 			<Text>The Egg</Text>
 		</Row>
 		<Row Tag="LOC_TRAIT_CIVILIZATION_BUILDING_THE_EGG_DESCRIPTION" Language="en_US">
-			<Text>Unique building that replaces the Art Museum with additional great person generation.</Text>
+			<Text>Unique building that replaces both Museums with enhanced cultural output but reduced amenities.</Text>
 		</Row>
 		<Row Tag="LOC_BUILDING_THE_EGG_NAME" Language="en_US">
 			<Text>The Egg</Text>
 		</Row>
 		<Row Tag="LOC_BUILDING_THE_EGG_DESCRIPTION" Language="en_US">
-			<Text>A unique New Yorker building that replaces the Art Museum. Must be built adjacent to the City Center.[NEWLINE][NEWLINE]+2 [ICON_CULTURE] Culture[NEWLINE]+1 [ICON_CITIZEN] Citizen slot[NEWLINE]+1 [ICON_GREATWRITER] Great Writer point per turn[NEWLINE]+1 [ICON_GREATARTIST] Great Artist point per turn[NEWLINE]+1 [ICON_GREATMUSICIAN] Great Musician point per turn[NEWLINE]2 Great Works of Art slots[NEWLINE][NEWLINE]Inspired by the iconic performing arts venue in Albany.</Text>
+			<Text>A unique New Yorker building that replaces both the Art Museum and Archaeological Museum.[NEWLINE][NEWLINE]+4 [ICON_CULTURE] Culture[NEWLINE]+1 [ICON_CITIZEN] Citizen slot[NEWLINE]+2 [ICON_GREATWRITER] Great Writer points per turn[NEWLINE]+2 [ICON_GREATARTIST] Great Artist points per turn[NEWLINE]+2 [ICON_GREATMUSICIAN] Great Musician points per turn[NEWLINE]3 Great Works of Art slots[NEWLINE]3 Artifact slots[NEWLINE]-3 [ICON_AMENITIES] Amenities[NEWLINE][NEWLINE]Inspired by the iconic performing arts venue in Albany.</Text>
 		</Row>
 
 		<!-- City Names (using unique tags to avoid conflicts with base game) -->

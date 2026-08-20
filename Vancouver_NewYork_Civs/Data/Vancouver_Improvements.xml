@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Vancouver Unique Improvement: Totem Pole -->
+<!-- Must be built on Woods adjacent to Coast -->
+<!-- +1 Gold, +1 Culture, +1 Faith -->
+<!-- +1 Food per adjacent Fishing Boat -->
+<!-- +1 Production per adjacent Woods -->
 <GameData>
 	<!-- Define Types -->
 	<Types>
@@ -25,48 +29,39 @@
 		</Row>
 	</Improvements>
 
-	<!-- Valid terrains: Land tiles (grass, plains, tundra, and hills variants) -->
-	<Improvement_ValidTerrains>
-		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TerrainType="TERRAIN_GRASS"/>
-		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TerrainType="TERRAIN_PLAINS"/>
-		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TerrainType="TERRAIN_TUNDRA"/>
-		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TerrainType="TERRAIN_GRASS_HILLS"/>
-		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TerrainType="TERRAIN_PLAINS_HILLS"/>
-		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TerrainType="TERRAIN_TUNDRA_HILLS"/>
-	</Improvement_ValidTerrains>
+	<!-- Valid Features: Must be built on Woods (Forest) -->
+	<Improvement_ValidFeatures>
+		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" FeatureType="FEATURE_FOREST" PrereqTech="TECH_SAILING"/>
+	</Improvement_ValidFeatures>
 
 	<!-- Builder can build this -->
 	<Improvement_ValidBuildUnits>
 		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" UnitType="UNIT_BUILDER"/>
 	</Improvement_ValidBuildUnits>
 
-	<!-- Base Yields: +1 Food, +1 Production, +1 Gold, +1 Culture -->
+	<!-- Base Yields: +1 Gold, +1 Culture, +1 Faith -->
 	<Improvement_YieldChanges>
-		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" YieldType="YIELD_FOOD" YieldChange="1"/>
-		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" YieldType="YIELD_PRODUCTION" YieldChange="1"/>
 		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" YieldType="YIELD_GOLD" YieldChange="1"/>
 		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" YieldType="YIELD_CULTURE" YieldChange="1"/>
+		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" YieldType="YIELD_FAITH" YieldChange="1"/>
 	</Improvement_YieldChanges>
-
-	<!-- Extra yields from Civics -->
-	<Improvement_BonusYieldChanges>
-		<!-- After Feudalism: +1 Food -->
-		<Row Id="TOTEM_POLE_FEUDALISM_FOOD" ImprovementType="IMPROVEMENT_TOTEM_POLE" YieldType="YIELD_FOOD" BonusYieldChange="1" PrereqCivic="CIVIC_FEUDALISM"/>
-		<!-- After Mercantilism: +1 Gold -->
-		<Row Id="TOTEM_POLE_MERCANTILISM_GOLD" ImprovementType="IMPROVEMENT_TOTEM_POLE" YieldType="YIELD_GOLD" BonusYieldChange="1" PrereqCivic="CIVIC_MERCANTILISM"/>
-		<!-- After Conservation: +1 Culture -->
-		<Row Id="TOTEM_POLE_CONSERVATION_CULTURE" ImprovementType="IMPROVEMENT_TOTEM_POLE" YieldType="YIELD_CULTURE" BonusYieldChange="1" PrereqCivic="CIVIC_CONSERVATION"/>
-		<!-- After Globalization: +1 Production -->
-		<Row Id="TOTEM_POLE_GLOBALIZATION_PRODUCTION" ImprovementType="IMPROVEMENT_TOTEM_POLE" YieldType="YIELD_PRODUCTION" BonusYieldChange="1" PrereqCivic="CIVIC_GLOBALIZATION"/>
-	</Improvement_BonusYieldChanges>
 
 	<!-- Tourism from Appeal after Conservation -->
 	<Improvement_Tourism>
 		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TourismSource="TOURISMSOURCE_APPEAL" PrereqCivic="CIVIC_CONSERVATION" ScalingFactor="100"/>
 	</Improvement_Tourism>
 
-	<!-- Adjacency requirement to Forest feature -->
+	<!-- Adjacency Bonuses -->
 	<Adjacency_YieldChanges>
-		<Row ID="Totem_Pole_Forest_Adjacency" Description="LOC_IMPROVEMENT_TOTEM_POLE_FOREST_ADJACENCY" YieldType="YIELD_CULTURE" YieldChange="1" AdjacentFeature="FEATURE_FOREST"/>
+		<!-- +1 Food per adjacent Fishing Boat improvement -->
+		<Row ID="Totem_Pole_FishingBoat_Adjacency" Description="LOC_IMPROVEMENT_TOTEM_POLE_FISHINGBOAT_ADJACENCY" YieldType="YIELD_FOOD" YieldChange="1" AdjacentImprovement="IMPROVEMENT_FISHING_BOATS"/>
+		<!-- +1 Production per adjacent Forest feature -->
+		<Row ID="Totem_Pole_Forest_Adjacency" Description="LOC_IMPROVEMENT_TOTEM_POLE_FOREST_ADJACENCY" YieldType="YIELD_PRODUCTION" YieldChange="1" AdjacentFeature="FEATURE_FOREST"/>
 	</Adjacency_YieldChanges>
+
+	<!-- Improvement Adjacency Requirements: Must be adjacent to Coast -->
+	<Improvement_Adjacencies>
+		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" YieldChangeId="Totem_Pole_FishingBoat_Adjacency"/>
+		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" YieldChangeId="Totem_Pole_Forest_Adjacency"/>
+	</Improvement_Adjacencies>
 </GameData>

@@ -16,30 +16,30 @@
 		<Row Name="ICON_ATLAS_CIVILIZATION_VANCOUVER" IconSize="22" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_CIVILIZATION_VANCOUVER_22.dds"/>
 
 		<!-- Leader Icons (small icons for UI) -->
-		<Row Name="ICON_ATLAS_LEADER_ROBERTO_LUONGO" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ROBERTO_LUONGO_256.dds"/>
-		<Row Name="ICON_ATLAS_LEADER_ROBERTO_LUONGO" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ROBERTO_LUONGO_80.dds"/>
-		<Row Name="ICON_ATLAS_LEADER_ROBERTO_LUONGO" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ROBERTO_LUONGO_64.dds"/>
-		<Row Name="ICON_ATLAS_LEADER_ROBERTO_LUONGO" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ROBERTO_LUONGO_55.dds"/>
-		<Row Name="ICON_ATLAS_LEADER_ROBERTO_LUONGO" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ROBERTO_LUONGO_50.dds"/>
-		<Row Name="ICON_ATLAS_LEADER_ROBERTO_LUONGO" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ROBERTO_LUONGO_45.dds"/>
-		<Row Name="ICON_ATLAS_LEADER_ROBERTO_LUONGO" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_ROBERTO_LUONGO_32.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_TERRY_FOX" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_TERRY_FOX_256.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_TERRY_FOX" IconSize="80" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_TERRY_FOX_80.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_TERRY_FOX" IconSize="64" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_TERRY_FOX_64.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_TERRY_FOX" IconSize="55" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_TERRY_FOX_55.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_TERRY_FOX" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_TERRY_FOX_50.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_TERRY_FOX" IconSize="45" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_TERRY_FOX_45.dds"/>
+		<Row Name="ICON_ATLAS_LEADER_TERRY_FOX" IconSize="32" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_LEADER_TERRY_FOX_32.dds"/>
 
 		<!-- Leader Portrait for leader selection screen -->
-		<Row Name="LEADER_ROBERTO_LUONGO_NEUTRAL" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ROBERTO_LUONGO_256.dds"/>
-		<Row Name="LEADER_ROBERTO_LUONGO_NEUTRAL" IconSize="214" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ROBERTO_LUONGO_214.dds"/>
-		<Row Name="LEADER_ROBERTO_LUONGO_NEUTRAL" IconSize="170" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ROBERTO_LUONGO_170.dds"/>
-		<Row Name="LEADER_ROBERTO_LUONGO_NEUTRAL" IconSize="128" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ROBERTO_LUONGO_128.dds"/>
-		<Row Name="LEADER_ROBERTO_LUONGO_NEUTRAL" IconSize="95" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ROBERTO_LUONGO_95.dds"/>
-		<Row Name="LEADER_ROBERTO_LUONGO_NEUTRAL" IconSize="70" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ROBERTO_LUONGO_70.dds"/>
-		<Row Name="LEADER_ROBERTO_LUONGO_NEUTRAL" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ROBERTO_LUONGO_50.dds"/>
-		<Row Name="LEADER_ROBERTO_LUONGO_NEUTRAL" IconSize="38" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ROBERTO_LUONGO_38.dds"/>
+		<Row Name="LEADER_TERRY_FOX_NEUTRAL" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_TERRY_FOX_256.dds"/>
+		<Row Name="LEADER_TERRY_FOX_NEUTRAL" IconSize="214" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_TERRY_FOX_214.dds"/>
+		<Row Name="LEADER_TERRY_FOX_NEUTRAL" IconSize="170" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_TERRY_FOX_170.dds"/>
+		<Row Name="LEADER_TERRY_FOX_NEUTRAL" IconSize="128" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_TERRY_FOX_128.dds"/>
+		<Row Name="LEADER_TERRY_FOX_NEUTRAL" IconSize="95" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_TERRY_FOX_95.dds"/>
+		<Row Name="LEADER_TERRY_FOX_NEUTRAL" IconSize="70" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_TERRY_FOX_70.dds"/>
+		<Row Name="LEADER_TERRY_FOX_NEUTRAL" IconSize="50" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_TERRY_FOX_50.dds"/>
+		<Row Name="LEADER_TERRY_FOX_NEUTRAL" IconSize="38" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_TERRY_FOX_38.dds"/>
 
 		<!-- Leader Background (Vancouver skyline) -->
-		<Row Name="LEADER_LUONGO_BACKGROUND" IconSize="1024" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_LUONGO_BACKGROUND.dds"/>
+		<Row Name="LEADER_TERRY_FOX_BACKGROUND" IconSize="1024" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_TERRY_FOX_BACKGROUND.dds"/>
 
 		<!-- Leader Fallback Portrait for 2D Leader Framework -->
-		<Row Name="FALLBACK_NEUTRAL_LEADER_ROBERTO_LUONGO" IconSize="1024" IconsPerRow="1" IconsPerColumn="1" Filename="FALLBACK_NEUTRAL_LEADER_ROBERTO_LUONGO.dds"/>
-		<Row Name="LEADER_ROBERTO_LUONGO_NEUTRAL_FALLBACK" IconSize="1024" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_ROBERTO_LUONGO_NEUTRAL.dds"/>
+		<Row Name="FALLBACK_NEUTRAL_LEADER_TERRY_FOX" IconSize="1024" IconsPerRow="1" IconsPerColumn="1" Filename="FALLBACK_NEUTRAL_LEADER_TERRY_FOX.dds"/>
+		<Row Name="LEADER_TERRY_FOX_NEUTRAL_FALLBACK" IconSize="1024" IconsPerRow="1" IconsPerColumn="1" Filename="LEADER_TERRY_FOX_NEUTRAL.dds"/>
 
 		<!-- Unit Icons -->
 		<Row Name="ICON_ATLAS_UNIT_VANCOUVER_CANUCKS_FAN" IconSize="256" IconsPerRow="1" IconsPerColumn="1" Filename="ICON_UNIT_VANCOUVER_CANUCKS_FAN_256.dds"/>
@@ -59,12 +59,12 @@
 
 	<IconDefinitions>
 		<Row Name="ICON_CIVILIZATION_VANCOUVER" Atlas="ICON_ATLAS_CIVILIZATION_VANCOUVER" Index="0"/>
-		<Row Name="ICON_LEADER_ROBERTO_LUONGO" Atlas="ICON_ATLAS_LEADER_ROBERTO_LUONGO" Index="0"/>
+		<Row Name="ICON_LEADER_TERRY_FOX" Atlas="ICON_ATLAS_LEADER_TERRY_FOX" Index="0"/>
 		<Row Name="ICON_UNIT_VANCOUVER_CANUCKS_FAN" Atlas="ICON_ATLAS_UNIT_VANCOUVER_CANUCKS_FAN" Index="0"/>
 		<Row Name="ICON_IMPROVEMENT_TOTEM_POLE" Atlas="ICON_ATLAS_IMPROVEMENT_TOTEM_POLE" Index="0"/>
-		<Row Name="LEADER_ROBERTO_LUONGO_NEUTRAL" Atlas="LEADER_ROBERTO_LUONGO_NEUTRAL" Index="0"/>
-		<Row Name="LEADER_LUONGO_BACKGROUND" Atlas="LEADER_LUONGO_BACKGROUND" Index="0"/>
-		<Row Name="FALLBACK_NEUTRAL_LEADER_ROBERTO_LUONGO" Atlas="FALLBACK_NEUTRAL_LEADER_ROBERTO_LUONGO" Index="0"/>
-		<Row Name="LEADER_ROBERTO_LUONGO_NEUTRAL_FALLBACK" Atlas="LEADER_ROBERTO_LUONGO_NEUTRAL_FALLBACK" Index="0"/>
+		<Row Name="LEADER_TERRY_FOX_NEUTRAL" Atlas="LEADER_TERRY_FOX_NEUTRAL" Index="0"/>
+		<Row Name="LEADER_TERRY_FOX_BACKGROUND" Atlas="LEADER_TERRY_FOX_BACKGROUND" Index="0"/>
+		<Row Name="FALLBACK_NEUTRAL_LEADER_TERRY_FOX" Atlas="FALLBACK_NEUTRAL_LEADER_TERRY_FOX" Index="0"/>
+		<Row Name="LEADER_TERRY_FOX_NEUTRAL_FALLBACK" Atlas="LEADER_TERRY_FOX_NEUTRAL_FALLBACK" Index="0"/>
 	</IconDefinitions>
 </GameData>

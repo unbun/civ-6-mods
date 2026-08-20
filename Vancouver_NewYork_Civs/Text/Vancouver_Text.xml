@@ -14,11 +14,11 @@
 		</Row>
 
 		<!-- Leader -->
-		<Row Tag="LOC_LEADER_ROBERTO_LUONGO_NAME" Language="en_US">
-			<Text>Roberto Luongo</Text>
+		<Row Tag="LOC_LEADER_TERRY_FOX_NAME" Language="en_US">
+			<Text>Terry Fox</Text>
 		</Row>
-		<Row Tag="LOC_LEADER_ROBERTO_LUONGO_QUOTE" Language="en_US">
-			<Text>Bury it, don't carry it. That's what champions do.</Text>
+		<Row Tag="LOC_LEADER_TERRY_FOX_QUOTE" Language="en_US">
+			<Text>Even if I don't finish, we need others to continue. It's got to keep going without me.</Text>
 		</Row>
 
 		<!-- Civilization Ability: Beautiful BC -->
@@ -26,15 +26,15 @@
 			<Text>Beautiful BC</Text>
 		</Row>
 		<Row Tag="LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_DESCRIPTION" Language="en_US">
-			<Text>+2 [ICON_CULTURE] Culture from Ski Resorts and Seaside Resorts. +2 [ICON_GOLD] Gold in all cities after Conservation. -2 [ICON_HOUSING] Housing in all cities.</Text>
+			<Text>+100% [ICON_TOURISM] Tourism from Ski Resorts, Seaside Resorts, Totem Poles, and National Parks. -2 [ICON_HOUSING] Housing in all cities. +1 [ICON_AMENITIES] Amenity from Airports.</Text>
 		</Row>
 
-		<!-- Leader Ability: Captain from the Crease -->
-		<Row Tag="LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_NAME" Language="en_US">
-			<Text>Captain from the Crease</Text>
+		<!-- Leader Ability: Marathon of Hope -->
+		<Row Tag="LOC_TRAIT_LEADER_MARATHON_OF_HOPE_NAME" Language="en_US">
+			<Text>Marathon of Hope</Text>
 		</Row>
-		<Row Tag="LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_DESCRIPTION" Language="en_US">
-			<Text>Units gain +5 [ICON_STRENGTH] Combat Strength when defending within your territory. Cities heal +10 HP per turn when under siege.</Text>
+		<Row Tag="LOC_TRAIT_LEADER_MARATHON_OF_HOPE_DESCRIPTION" Language="en_US">
+			<Text>All units gain +1 [ICON_MOVEMENT] Movement when on your home continent. Campus buildings and Great Scientists cost 50% less [ICON_GOLD] Gold to purchase.</Text>
 		</Row>
 
 		<!-- Unique Unit: Canucks Fan -->
@@ -42,25 +42,19 @@
 			<Text>Canucks Fan</Text>
 		</Row>
 		<Row Tag="LOC_TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN_DESCRIPTION" Language="en_US">
-			<Text>Unique ancient era unit that replaces the Warrior.</Text>
+			<Text>Unique ancient era unit that replaces the Warrior with +4 [ICON_STRENGTH] Combat Strength and periodic riot behavior.</Text>
 		</Row>
 		<Row Tag="LOC_UNIT_VANCOUVER_CANUCKS_FAN_NAME" Language="en_US">
 			<Text>Canucks Fan</Text>
 		</Row>
 		<Row Tag="LOC_UNIT_VANCOUVER_CANUCKS_FAN_DESCRIPTION" Language="en_US">
-			<Text>Vancouverite unique ancient era unit that replaces the Warrior. Has slightly higher [ICON_STRENGTH] Combat Strength but occasionally causes chaos in friendly territory. These passionate supporters bring energy and mayhem wherever they go.</Text>
+			<Text>Vancouverite unique ancient era unit that replaces the Warrior. +4 [ICON_STRENGTH] Combat Strength. Every 5 turns: automatically pillages current tile without movement penalty, or attacks the city if garrisoned. These passionate supporters bring energy and mayhem wherever they go.</Text>
 		</Row>
 		<Row Tag="LOC_ABILITY_CANUCKS_FAN_RIOT_NAME" Language="en_US">
 			<Text>Riot Mode</Text>
 		</Row>
 		<Row Tag="LOC_ABILITY_CANUCKS_FAN_RIOT_DESCRIPTION" Language="en_US">
-			<Text>+2 [ICON_STRENGTH] Combat Strength. May cause unexpected incidents in friendly cities.</Text>
-		</Row>
-		<Row Tag="LOC_ABILITY_VANCOUVER_DEFENDER_NAME" Language="en_US">
-			<Text>Home Ice Advantage</Text>
-		</Row>
-		<Row Tag="LOC_ABILITY_VANCOUVER_DEFENDER_DESCRIPTION" Language="en_US">
-			<Text>+5 [ICON_STRENGTH] Combat Strength when defending.</Text>
+			<Text>+4 [ICON_STRENGTH] Combat Strength. Every 5 turns: pillages current tile or damages garrisoned city.</Text>
 		</Row>
 
 		<!-- Unique Improvement: Totem Pole -->
@@ -68,16 +62,19 @@
 			<Text>Totem Pole</Text>
 		</Row>
 		<Row Tag="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_TOTEM_POLE_DESCRIPTION" Language="en_US">
-			<Text>Unique improvement providing yields that increase through the civics tree.</Text>
+			<Text>Unique improvement that must be built on Woods adjacent to Coast. Provides yields and adjacency bonuses.</Text>
 		</Row>
 		<Row Tag="LOC_IMPROVEMENT_TOTEM_POLE_NAME" Language="en_US">
 			<Text>Totem Pole</Text>
 		</Row>
 		<Row Tag="LOC_IMPROVEMENT_TOTEM_POLE_DESCRIPTION" Language="en_US">
-			<Text>Unlocks the Builder ability to construct a Totem Pole, unique to Vancouver.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food[NEWLINE]+1 [ICON_PRODUCTION] Production[NEWLINE]+1 [ICON_GOLD] Gold[NEWLINE]+1 [ICON_CULTURE] Culture[NEWLINE][NEWLINE]Extra yields as you advance through the Civics tree. Provides [ICON_TOURISM] Tourism equal to Appeal after researching Conservation. +1 [ICON_CULTURE] Culture from adjacent Forests. Unlocked with Sailing.</Text>
+			<Text>Unlocks the Builder ability to construct a Totem Pole, unique to Vancouver.[NEWLINE][NEWLINE]Must be built on Woods adjacent to Coast.[NEWLINE][NEWLINE]+1 [ICON_GOLD] Gold[NEWLINE]+1 [ICON_CULTURE] Culture[NEWLINE]+1 [ICON_FAITH] Faith[NEWLINE]+1 [ICON_FOOD] Food per adjacent Fishing Boat[NEWLINE]+1 [ICON_PRODUCTION] Production per adjacent Woods[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism equal to Appeal after researching Conservation. Unlocked with Sailing.</Text>
 		</Row>
 		<Row Tag="LOC_IMPROVEMENT_TOTEM_POLE_FOREST_ADJACENCY" Language="en_US">
-			<Text>+1 [ICON_CULTURE] Culture from each adjacent Forest.</Text>
+			<Text>+1 [ICON_PRODUCTION] Production from each adjacent Woods.</Text>
+		</Row>
+		<Row Tag="LOC_IMPROVEMENT_TOTEM_POLE_FISHINGBOAT_ADJACENCY" Language="en_US">
+			<Text>+1 [ICON_FOOD] Food from each adjacent Fishing Boat.</Text>
 		</Row>
 
 		<!-- City Names (using unique tags to avoid conflicts with base game) -->

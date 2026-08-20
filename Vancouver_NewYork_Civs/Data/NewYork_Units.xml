@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- New York Unique Units: Sal the Mule (replaces Trader) and Knicks Fan (replaces Catapult) -->
+<!-- New York Unique Units: Sal the Mule (replaces Trader) and Knicks Fan (replaces Heavy Chariot) -->
 <GameData>
 	<!-- Define Types -->
 	<Types>
@@ -7,7 +7,7 @@
 		<Row Type="ABILITY_SAL_MULE_RIVER" Kind="KIND_ABILITY"/>
 		<Row Type="ABILITY_SAL_MULE_TRADE" Kind="KIND_ABILITY"/>
 		<Row Type="UNIT_NEW_YORK_KNICKS_FAN" Kind="KIND_UNIT"/>
-		<Row Type="ABILITY_KNICKS_FAN_RANGE" Kind="KIND_ABILITY"/>
+		<Row Type="ABILITY_KNICKS_FAN_MOMENTUM" Kind="KIND_ABILITY"/>
 	</Types>
 
 	<!-- Define the Units -->
@@ -29,26 +29,23 @@
 			<PurchaseYield>YIELD_GOLD</PurchaseYield>
 			<PrereqCivic>CIVIC_FOREIGN_TRADE</PrereqCivic>
 		</Row>
-		<!-- Knicks Fan - Catapult Replacement -->
+		<!-- Knicks Fan - Heavy Chariot Replacement -->
 		<Row>
 			<UnitType>UNIT_NEW_YORK_KNICKS_FAN</UnitType>
 			<Name>LOC_UNIT_NEW_YORK_KNICKS_FAN_NAME</Name>
 			<Description>LOC_UNIT_NEW_YORK_KNICKS_FAN_DESCRIPTION</Description>
 			<TraitType>TRAIT_CIVILIZATION_UNIT_KNICKS_FAN</TraitType>
-			<BaseMoves>2</BaseMoves>
-			<Cost>120</Cost>
-			<Maintenance>2</Maintenance>
+			<BaseMoves>3</BaseMoves>
+			<Cost>65</Cost>
+			<Maintenance>1</Maintenance>
 			<BaseSightRange>2</BaseSightRange>
 			<Domain>DOMAIN_LAND</Domain>
-			<Combat>10</Combat>
-			<RangedCombat>25</RangedCombat>
-			<Range>3</Range>
-			<Bombard>35</Bombard>
+			<Combat>28</Combat>
 			<FormationClass>FORMATION_CLASS_LAND_COMBAT</FormationClass>
-			<PromotionClass>PROMOTION_CLASS_SIEGE</PromotionClass>
+			<PromotionClass>PROMOTION_CLASS_HEAVY_CAVALRY</PromotionClass>
 			<AdvisorType>ADVISOR_CONQUEST</AdvisorType>
 			<PurchaseYield>YIELD_GOLD</PurchaseYield>
-			<PrereqTech>TECH_ENGINEERING</PrereqTech>
+			<PrereqTech>TECH_WHEEL</PrereqTech>
 			<MustPurchase>false</MustPurchase>
 		</Row>
 	</Units>
@@ -56,7 +53,7 @@
 	<!-- Unit Replaces -->
 	<UnitReplaces>
 		<Row CivUniqueUnitType="UNIT_NEW_YORK_SAL_MULE" ReplacesUnitType="UNIT_TRADER"/>
-		<Row CivUniqueUnitType="UNIT_NEW_YORK_KNICKS_FAN" ReplacesUnitType="UNIT_CATAPULT"/>
+		<Row CivUniqueUnitType="UNIT_NEW_YORK_KNICKS_FAN" ReplacesUnitType="UNIT_HEAVY_CHARIOT"/>
 	</UnitReplaces>
 
 	<!-- Unit AI Types -->
@@ -65,12 +62,12 @@
 	</UnitAiInfos>
 
 	<TypeTags>
-		<Row Type="UNIT_NEW_YORK_KNICKS_FAN" Tag="CLASS_SIEGE"/>
+		<Row Type="UNIT_NEW_YORK_KNICKS_FAN" Tag="CLASS_HEAVY_CAVALRY"/>
 	</TypeTags>
 
 	<!-- Unit Upgrade Paths -->
 	<UnitUpgrades>
-		<Row Unit="UNIT_NEW_YORK_KNICKS_FAN" UpgradeUnit="UNIT_TREBUCHET"/>
+		<Row Unit="UNIT_NEW_YORK_KNICKS_FAN" UpgradeUnit="UNIT_KNIGHT"/>
 	</UnitUpgrades>
 
 	<!-- Unit Abilities -->
@@ -86,9 +83,9 @@
 			<Description>LOC_ABILITY_SAL_MULE_TRADE_DESCRIPTION</Description>
 		</Row>
 		<Row>
-			<UnitAbilityType>ABILITY_KNICKS_FAN_RANGE</UnitAbilityType>
-			<Name>LOC_ABILITY_KNICKS_FAN_RANGE_NAME</Name>
-			<Description>LOC_ABILITY_KNICKS_FAN_RANGE_DESCRIPTION</Description>
+			<UnitAbilityType>ABILITY_KNICKS_FAN_MOMENTUM</UnitAbilityType>
+			<Name>LOC_ABILITY_KNICKS_FAN_MOMENTUM_NAME</Name>
+			<Description>LOC_ABILITY_KNICKS_FAN_MOMENTUM_DESCRIPTION</Description>
 		</Row>
 	</UnitAbilities>
 
@@ -103,7 +100,7 @@
 		<Row Type="ABILITY_SAL_MULE_RIVER" Tag="CLASS_NEW_YORK_SAL_MULE"/>
 		<Row Type="ABILITY_SAL_MULE_TRADE" Tag="CLASS_NEW_YORK_SAL_MULE"/>
 		<Row Type="UNIT_NEW_YORK_KNICKS_FAN" Tag="CLASS_NEW_YORK_KNICKS_FAN"/>
-		<Row Type="ABILITY_KNICKS_FAN_RANGE" Tag="CLASS_NEW_YORK_KNICKS_FAN"/>
+		<Row Type="ABILITY_KNICKS_FAN_MOMENTUM" Tag="CLASS_NEW_YORK_KNICKS_FAN"/>
 	</TypeTags>
 
 	<!-- Unit ability modifiers -->
@@ -114,8 +111,7 @@
 	<!-- Domestic Trade Route Gold Bonus applied through trait modifiers -->
 	<TraitModifiers>
 		<Row TraitType="TRAIT_CIVILIZATION_UNIT_SAL_MULE" ModifierId="SAL_MULE_DOMESTIC_TRADE_GOLD"/>
-		<!-- Knicks Fan: Reduced upgrade cost (represents the 53-year patience) -->
-		<Row TraitType="TRAIT_CIVILIZATION_UNIT_KNICKS_FAN" ModifierId="KNICKS_FAN_UPGRADE_DISCOUNT"/>
+		<!-- Knicks Fan: Combat bonus is handled via Lua script for city capture/loss mechanics -->
 	</TraitModifiers>
 
 	<Modifiers>
@@ -132,19 +128,12 @@
 			<ModifierType>MODIFIER_PLAYER_ADJUST_TRADE_ROUTE_YIELD_FOR_DOMESTIC</ModifierType>
 		</Row>
 
-		<!-- Knicks Fan: 53% reduced upgrade cost (represents 53 years of patience) -->
-		<Row>
-			<ModifierId>KNICKS_FAN_UPGRADE_DISCOUNT</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_UNITS_ADJUST_UNIT_UPGRADE_COST</ModifierType>
-			<SubjectRequirementSetId>NY_UNIT_IS_KNICKS_FAN</SubjectRequirementSetId>
-		</Row>
 	</Modifiers>
 
 	<ModifierArguments>
 		<Row ModifierId="SAL_MULE_RIVER_MOVEMENT" Name="Amount" Value="2"/>
 		<Row ModifierId="SAL_MULE_DOMESTIC_TRADE_GOLD" Name="YieldType" Value="YIELD_GOLD"/>
 		<Row ModifierId="SAL_MULE_DOMESTIC_TRADE_GOLD" Name="Amount" Value="3"/>
-		<Row ModifierId="KNICKS_FAN_UPGRADE_DISCOUNT" Name="Amount" Value="-53"/>
 	</ModifierArguments>
 
 	<!-- Requirement Sets -->
@@ -153,16 +142,11 @@
 			<RequirementSetId>NY_PLOT_ADJACENT_TO_RIVER_OR_LAKE</RequirementSetId>
 			<RequirementSetType>REQUIREMENTSET_TEST_ANY</RequirementSetType>
 		</Row>
-		<Row>
-			<RequirementSetId>NY_UNIT_IS_KNICKS_FAN</RequirementSetId>
-			<RequirementSetType>REQUIREMENTSET_TEST_ALL</RequirementSetType>
-		</Row>
 	</RequirementSets>
 
 	<RequirementSetRequirements>
 		<Row RequirementSetId="NY_PLOT_ADJACENT_TO_RIVER_OR_LAKE" RequirementId="NY_REQUIRES_PLOT_ADJACENT_TO_RIVER"/>
 		<Row RequirementSetId="NY_PLOT_ADJACENT_TO_RIVER_OR_LAKE" RequirementId="NY_REQUIRES_PLOT_IS_LAKE"/>
-		<Row RequirementSetId="NY_UNIT_IS_KNICKS_FAN" RequirementId="NY_REQUIRES_UNIT_IS_KNICKS_FAN"/>
 	</RequirementSetRequirements>
 
 	<Requirements>
@@ -174,14 +158,9 @@
 			<RequirementId>NY_REQUIRES_PLOT_IS_LAKE</RequirementId>
 			<RequirementType>REQUIREMENT_PLOT_FEATURE_TYPE_MATCHES</RequirementType>
 		</Row>
-		<Row>
-			<RequirementId>NY_REQUIRES_UNIT_IS_KNICKS_FAN</RequirementId>
-			<RequirementType>REQUIREMENT_UNIT_TYPE_MATCHES</RequirementType>
-		</Row>
 	</Requirements>
 
 	<RequirementArguments>
 		<Row RequirementId="NY_REQUIRES_PLOT_IS_LAKE" Name="FeatureType" Value="FEATURE_LAKE"/>
-		<Row RequirementId="NY_REQUIRES_UNIT_IS_KNICKS_FAN" Name="UnitType" Value="UNIT_NEW_YORK_KNICKS_FAN"/>
 	</RequirementArguments>
 </GameData>

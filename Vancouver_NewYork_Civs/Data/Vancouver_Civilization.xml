@@ -37,20 +37,24 @@
 		<Row CivilizationType="CIVILIZATION_VANCOUVER" CityName="LOC_CITY_NAME_VANCOUVER_CHILLIWACK"/>
 	</CityNames>
 
-	<!-- Start Bias: Mountains, Forests, Coast, Rivers, High Appeal -->
+	<!-- Start Bias: Mountains, Forests, Coast, Rivers, Archipelago, High Appeal -->
 	<StartBiasTerrains>
+		<!-- Mountains (Tier 1 - strongest preference) -->
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_GRASS_MOUNTAIN" Tier="1"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_PLAINS_MOUNTAIN" Tier="1"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_TUNDRA_MOUNTAIN" Tier="2"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_SNOW_MOUNTAIN" Tier="3"/>
+		<!-- Coast (Tier 2 - for Totem Pole coastal adjacency) -->
 		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_COAST" Tier="2"/>
-		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_GRASS_MOUNTAIN" Tier="3"/>
-		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_PLAINS_MOUNTAIN" Tier="3"/>
-		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_TUNDRA_MOUNTAIN" Tier="3"/>
-		<Row CivilizationType="CIVILIZATION_VANCOUVER" TerrainType="TERRAIN_SNOW_MOUNTAIN" Tier="4"/>
 	</StartBiasTerrains>
 
 	<StartBiasFeatures>
-		<Row CivilizationType="CIVILIZATION_VANCOUVER" FeatureType="FEATURE_FOREST" Tier="2"/>
+		<!-- Forests (Tier 1 - for Totem Pole placement) -->
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" FeatureType="FEATURE_FOREST" Tier="1"/>
 	</StartBiasFeatures>
 
 	<StartBiasRivers>
+		<!-- Rivers (Tier 2) -->
 		<Row CivilizationType="CIVILIZATION_VANCOUVER" Tier="2"/>
 	</StartBiasRivers>
 

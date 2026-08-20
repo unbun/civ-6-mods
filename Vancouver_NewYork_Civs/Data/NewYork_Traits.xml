@@ -20,36 +20,44 @@
 	</Traits>
 
 	<!-- Empire State Modifiers:
-	     - Second city gets a free monument
-	     - Capital city center cannot hold Great Works (removed)
-	     - Second city can hold more Great Works
+	     - Capital city cannot have excess happiness (no amenity bonus to capital)
+	     - Second city gets +2 Food, +2 Production
 	     - +50% production towards Canal districts -->
 
 	<TraitModifiers>
-		<!-- Second City gets free Monument -->
-		<Row TraitType="TRAIT_CIVILIZATION_EMPIRE_STATE" ModifierId="EMPIRE_STATE_SECOND_CITY_FREE_MONUMENT"/>
+		<!-- Capital amenity penalty (no excess happiness) -->
+		<Row TraitType="TRAIT_CIVILIZATION_EMPIRE_STATE" ModifierId="EMPIRE_STATE_CAPITAL_NO_EXCESS_HAPPINESS"/>
+		<!-- Second City bonuses: +2 Food, +2 Production -->
+		<Row TraitType="TRAIT_CIVILIZATION_EMPIRE_STATE" ModifierId="EMPIRE_STATE_SECOND_CITY_FOOD"/>
+		<Row TraitType="TRAIT_CIVILIZATION_EMPIRE_STATE" ModifierId="EMPIRE_STATE_SECOND_CITY_PRODUCTION"/>
 		<!-- Canal Production Bonus -->
 		<Row TraitType="TRAIT_CIVILIZATION_EMPIRE_STATE" ModifierId="EMPIRE_STATE_CANAL_PRODUCTION"/>
-		<!-- Second city Great Works slots -->
-		<Row TraitType="TRAIT_CIVILIZATION_EMPIRE_STATE" ModifierId="EMPIRE_STATE_SECOND_CITY_GREAT_WORKS"/>
 
-		<!-- Federalist Papers: Free boosts for specific techs/civics -->
-		<Row TraitType="TRAIT_LEADER_FEDERALIST_PAPERS" ModifierId="FEDERALIST_BOOST_WRITING"/>
-		<Row TraitType="TRAIT_LEADER_FEDERALIST_PAPERS" ModifierId="FEDERALIST_BOOST_APPRENTICESHIP"/>
-		<Row TraitType="TRAIT_LEADER_FEDERALIST_PAPERS" ModifierId="FEDERALIST_BOOST_PRINTING"/>
-		<Row TraitType="TRAIT_LEADER_FEDERALIST_PAPERS" ModifierId="FEDERALIST_BOOST_POLITICAL_PHILOSOPHY"/>
-		<Row TraitType="TRAIT_LEADER_FEDERALIST_PAPERS" ModifierId="FEDERALIST_BOOST_RECORDED_HISTORY"/>
-		<Row TraitType="TRAIT_LEADER_FEDERALIST_PAPERS" ModifierId="FEDERALIST_BOOST_HUMANISM"/>
-		<Row TraitType="TRAIT_LEADER_FEDERALIST_PAPERS" ModifierId="FEDERALIST_BOOST_IDEOLOGY"/>
-		<Row TraitType="TRAIT_LEADER_FEDERALIST_PAPERS" ModifierId="FEDERALIST_BOOST_SUFFRAGE"/>
+		<!-- Federalist Papers: Unlock Tier 3 Governments with Printing Press tech -->
+		<Row TraitType="TRAIT_LEADER_FEDERALIST_PAPERS" ModifierId="FEDERALIST_UNLOCK_COMMUNISM"/>
+		<Row TraitType="TRAIT_LEADER_FEDERALIST_PAPERS" ModifierId="FEDERALIST_UNLOCK_FASCISM"/>
+		<Row TraitType="TRAIT_LEADER_FEDERALIST_PAPERS" ModifierId="FEDERALIST_UNLOCK_DEMOCRACY"/>
 	</TraitModifiers>
 
 	<!-- Define Modifiers -->
 	<Modifiers>
-		<!-- Second city gets free Monument - attached to player, targets cities -->
+		<!-- Capital cannot have excess happiness (reduce amenities in capital) -->
 		<Row>
-			<ModifierId>EMPIRE_STATE_SECOND_CITY_FREE_MONUMENT</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_CITIES_ADD_BUILDING</ModifierType>
+			<ModifierId>EMPIRE_STATE_CAPITAL_NO_EXCESS_HAPPINESS</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_CAPITAL_CITY_ADJUST_AMENITY</ModifierType>
+		</Row>
+
+		<!-- Second city gets +2 Food -->
+		<Row>
+			<ModifierId>EMPIRE_STATE_SECOND_CITY_FOOD</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_CITY_YIELD_CHANGE</ModifierType>
+			<SubjectRequirementSetId>REQSET_CITY_IS_SECOND_CITY</SubjectRequirementSetId>
+		</Row>
+
+		<!-- Second city gets +2 Production -->
+		<Row>
+			<ModifierId>EMPIRE_STATE_SECOND_CITY_PRODUCTION</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_CITY_YIELD_CHANGE</ModifierType>
 			<SubjectRequirementSetId>REQSET_CITY_IS_SECOND_CITY</SubjectRequirementSetId>
 		</Row>
 
@@ -59,92 +67,60 @@
 			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION</ModifierType>
 		</Row>
 
-		<!-- Second city gets extra Great Work slots -->
+		<!-- Federalist Papers: Unlock Tier 3 Governments with Printing Press -->
 		<Row>
-			<ModifierId>EMPIRE_STATE_SECOND_CITY_GREAT_WORKS</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_GREAT_WORKS_SLOTS</ModifierType>
-			<SubjectRequirementSetId>REQSET_CITY_IS_SECOND_CITY</SubjectRequirementSetId>
-		</Row>
-
-		<!-- Federalist Papers: Free Boosts -->
-		<Row>
-			<ModifierId>FEDERALIST_BOOST_WRITING</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_GRANT_SPECIFIC_TECH_BOOST</ModifierType>
+			<ModifierId>FEDERALIST_UNLOCK_COMMUNISM</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_GRANT_GOVERNMENT_UNLOCK</ModifierType>
 		</Row>
 		<Row>
-			<ModifierId>FEDERALIST_BOOST_APPRENTICESHIP</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_GRANT_SPECIFIC_TECH_BOOST</ModifierType>
+			<ModifierId>FEDERALIST_UNLOCK_FASCISM</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_GRANT_GOVERNMENT_UNLOCK</ModifierType>
 		</Row>
 		<Row>
-			<ModifierId>FEDERALIST_BOOST_PRINTING</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_GRANT_SPECIFIC_TECH_BOOST</ModifierType>
-		</Row>
-		<Row>
-			<ModifierId>FEDERALIST_BOOST_POLITICAL_PHILOSOPHY</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_GRANT_SPECIFIC_CIVIC_BOOST</ModifierType>
-		</Row>
-		<Row>
-			<ModifierId>FEDERALIST_BOOST_RECORDED_HISTORY</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_GRANT_SPECIFIC_CIVIC_BOOST</ModifierType>
-		</Row>
-		<Row>
-			<ModifierId>FEDERALIST_BOOST_HUMANISM</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_GRANT_SPECIFIC_CIVIC_BOOST</ModifierType>
-		</Row>
-		<Row>
-			<ModifierId>FEDERALIST_BOOST_IDEOLOGY</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_GRANT_SPECIFIC_CIVIC_BOOST</ModifierType>
-		</Row>
-		<Row>
-			<ModifierId>FEDERALIST_BOOST_SUFFRAGE</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_GRANT_SPECIFIC_CIVIC_BOOST</ModifierType>
+			<ModifierId>FEDERALIST_UNLOCK_DEMOCRACY</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_GRANT_GOVERNMENT_UNLOCK</ModifierType>
 		</Row>
 	</Modifiers>
 
 	<!-- Modifier Arguments -->
 	<ModifierArguments>
-		<!-- Second City Free Monument -->
-		<Row ModifierId="EMPIRE_STATE_SECOND_CITY_FREE_MONUMENT" Name="BuildingType" Value="BUILDING_MONUMENT"/>
+		<!-- Capital amenity penalty (large negative to prevent excess happiness) -->
+		<Row ModifierId="EMPIRE_STATE_CAPITAL_NO_EXCESS_HAPPINESS" Name="Amount" Value="-10"/>
+
+		<!-- Second city +2 Food -->
+		<Row ModifierId="EMPIRE_STATE_SECOND_CITY_FOOD" Name="YieldType" Value="YIELD_FOOD"/>
+		<Row ModifierId="EMPIRE_STATE_SECOND_CITY_FOOD" Name="Amount" Value="2"/>
+
+		<!-- Second city +2 Production -->
+		<Row ModifierId="EMPIRE_STATE_SECOND_CITY_PRODUCTION" Name="YieldType" Value="YIELD_PRODUCTION"/>
+		<Row ModifierId="EMPIRE_STATE_SECOND_CITY_PRODUCTION" Name="Amount" Value="2"/>
 
 		<!-- Canal Production (+50%) -->
 		<Row ModifierId="EMPIRE_STATE_CANAL_PRODUCTION" Name="DistrictType" Value="DISTRICT_CANAL"/>
 		<Row ModifierId="EMPIRE_STATE_CANAL_PRODUCTION" Name="Amount" Value="50"/>
 
-		<!-- Second City Great Works slots (+3 for 3x the normal amount) -->
-		<Row ModifierId="EMPIRE_STATE_SECOND_CITY_GREAT_WORKS" Name="Amount" Value="3"/>
-
-		<!-- Federalist Papers: Tech Boosts -->
-		<Row ModifierId="FEDERALIST_BOOST_WRITING" Name="TechType" Value="TECH_WRITING"/>
-		<Row ModifierId="FEDERALIST_BOOST_APPRENTICESHIP" Name="TechType" Value="TECH_APPRENTICESHIP"/>
-		<Row ModifierId="FEDERALIST_BOOST_PRINTING" Name="TechType" Value="TECH_PRINTING"/>
-
-		<!-- Federalist Papers: Civic Boosts -->
-		<Row ModifierId="FEDERALIST_BOOST_POLITICAL_PHILOSOPHY" Name="CivicType" Value="CIVIC_POLITICAL_PHILOSOPHY"/>
-		<Row ModifierId="FEDERALIST_BOOST_RECORDED_HISTORY" Name="CivicType" Value="CIVIC_RECORDED_HISTORY"/>
-		<Row ModifierId="FEDERALIST_BOOST_HUMANISM" Name="CivicType" Value="CIVIC_HUMANISM"/>
-		<Row ModifierId="FEDERALIST_BOOST_IDEOLOGY" Name="CivicType" Value="CIVIC_IDEOLOGY"/>
-		<Row ModifierId="FEDERALIST_BOOST_SUFFRAGE" Name="CivicType" Value="CIVIC_SUFFRAGE"/>
+		<!-- Federalist Papers: Unlock governments with Printing Press tech -->
+		<Row ModifierId="FEDERALIST_UNLOCK_COMMUNISM" Name="GovernmentType" Value="GOVERNMENT_COMMUNISM"/>
+		<Row ModifierId="FEDERALIST_UNLOCK_COMMUNISM" Name="TechType" Value="TECH_PRINTING"/>
+		<Row ModifierId="FEDERALIST_UNLOCK_FASCISM" Name="GovernmentType" Value="GOVERNMENT_FASCISM"/>
+		<Row ModifierId="FEDERALIST_UNLOCK_FASCISM" Name="TechType" Value="TECH_PRINTING"/>
+		<Row ModifierId="FEDERALIST_UNLOCK_DEMOCRACY" Name="GovernmentType" Value="GOVERNMENT_DEMOCRACY"/>
+		<Row ModifierId="FEDERALIST_UNLOCK_DEMOCRACY" Name="TechType" Value="TECH_PRINTING"/>
 	</ModifierArguments>
 
 	<!-- Requirement Sets for Second City -->
 	<RequirementSets>
 		<Row RequirementSetId="REQSET_CITY_IS_SECOND_CITY" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
-		<Row RequirementSetId="CITY_IS_NOT_CAPITAL" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
-		<Row RequirementSetId="CITY_IS_CAPITAL" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
 	</RequirementSets>
 
 	<RequirementSetRequirements>
 		<Row RequirementSetId="REQSET_CITY_IS_SECOND_CITY" RequirementId="REQ_CITY_IS_NOT_CAPITAL"/>
 		<Row RequirementSetId="REQSET_CITY_IS_SECOND_CITY" RequirementId="REQ_PLAYER_HAS_TWO_CITIES"/>
-		<Row RequirementSetId="CITY_IS_NOT_CAPITAL" RequirementId="REQUIRES_CITY_IS_NOT_CAPITAL"/>
-		<Row RequirementSetId="CITY_IS_CAPITAL" RequirementId="REQUIRES_CITY_IS_CAPITAL"/>
 	</RequirementSetRequirements>
 
 	<Requirements>
 		<Row RequirementId="REQ_CITY_IS_NOT_CAPITAL" RequirementType="REQUIREMENT_CITY_IS_CAPITAL" Inverse="true"/>
 		<Row RequirementId="REQ_PLAYER_HAS_TWO_CITIES" RequirementType="REQUIREMENT_PLAYER_HAS_AT_LEAST_NUMBER_CITIES"/>
-		<Row RequirementId="REQUIRES_CITY_IS_NOT_CAPITAL" RequirementType="REQUIREMENT_CITY_IS_CAPITAL" Inverse="true"/>
-		<Row RequirementId="REQUIRES_CITY_IS_CAPITAL" RequirementType="REQUIREMENT_CITY_IS_CAPITAL"/>
 	</Requirements>
 
 	<RequirementArguments>

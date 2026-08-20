@@ -65,6 +65,6 @@
 	</Modifiers>
 
 	<ModifierArguments>
-		<Row ModifierId="CANUCKS_FAN_SELF_DAMAGE" Name="Amount" Value="2"/>
+		<Row ModifierId="CANUCKS_FAN_SELF_DAMAGE" Name="Amount" Value="4"/>
 	</ModifierArguments>
 </GameData>

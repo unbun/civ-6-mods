@@ -1,42 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Roberto Luongo Leader Definition -->
+<!-- Terry Fox Leader Definition -->
 <GameData>
 	<!-- Define Types -->
 	<Types>
-		<Row Type="LEADER_ROBERTO_LUONGO" Kind="KIND_LEADER"/>
+		<Row Type="LEADER_TERRY_FOX" Kind="KIND_LEADER"/>
 	</Types>
 
 	<!-- Define the Leader -->
 	<Leaders>
 		<Row>
-			<LeaderType>LEADER_ROBERTO_LUONGO</LeaderType>
-			<Name>LOC_LEADER_ROBERTO_LUONGO_NAME</Name>
+			<LeaderType>LEADER_TERRY_FOX</LeaderType>
+			<Name>LOC_LEADER_TERRY_FOX_NAME</Name>
 			<SceneLayers>4</SceneLayers>
 		</Row>
 	</Leaders>
 
 	<!-- Leader Traits -->
 	<LeaderTraits>
-		<Row LeaderType="LEADER_ROBERTO_LUONGO" TraitType="TRAIT_LEADER_CAPTAIN_FROM_CREASE"/>
+		<Row LeaderType="LEADER_TERRY_FOX" TraitType="TRAIT_LEADER_MARATHON_OF_HOPE"/>
 	</LeaderTraits>
 
 	<!-- Link Leader to Civilization -->
 	<CivilizationLeaders>
-		<Row CivilizationType="CIVILIZATION_VANCOUVER" LeaderType="LEADER_ROBERTO_LUONGO" CapitalName="LOC_CITY_NAME_VANCOUVER_VANCOUVER"/>
+		<Row CivilizationType="CIVILIZATION_VANCOUVER" LeaderType="LEADER_TERRY_FOX" CapitalName="LOC_CITY_NAME_VANCOUVER_VANCOUVER"/>
 	</CivilizationLeaders>
 
 	<!-- AI Agenda (using existing agendas for simplicity) -->
 	<HistoricalAgendas>
-		<Row LeaderType="LEADER_ROBERTO_LUONGO" AgendaType="AGENDA_WONDER_OBSESSED"/>
+		<Row LeaderType="LEADER_TERRY_FOX" AgendaType="AGENDA_EXPLORER"/>
 	</HistoricalAgendas>
 
 	<!-- Leader Quotes -->
 	<LeaderQuotes>
-		<Row LeaderType="LEADER_ROBERTO_LUONGO" Quote="LOC_LEADER_ROBERTO_LUONGO_QUOTE"/>
+		<Row LeaderType="LEADER_TERRY_FOX" Quote="LOC_LEADER_TERRY_FOX_QUOTE"/>
 	</LeaderQuotes>
 
 	<!-- Custom leader portrait and Vancouver skyline background -->
 	<LoadingInfo>
-		<Row LeaderType="LEADER_ROBERTO_LUONGO" ForegroundImage="LEADER_ROBERTO_LUONGO_NEUTRAL" BackgroundImage="LEADER_LUONGO_BACKGROUND" PlayDawnOfManAudio="false"/>
+		<Row LeaderType="LEADER_TERRY_FOX" ForegroundImage="LEADER_TERRY_FOX_NEUTRAL" BackgroundImage="LEADER_TERRY_FOX_BACKGROUND" PlayDawnOfManAudio="false"/>
 	</LoadingInfo>
 </GameData>

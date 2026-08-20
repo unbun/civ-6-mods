@@ -6,7 +6,7 @@
 		<Row Type="TRAIT_CIVILIZATION_BEAUTIFUL_BC" Kind="KIND_TRAIT"/>
 		<Row Type="TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN" Kind="KIND_TRAIT"/>
 		<Row Type="TRAIT_CIVILIZATION_IMPROVEMENT_TOTEM_POLE" Kind="KIND_TRAIT"/>
-		<Row Type="TRAIT_LEADER_CAPTAIN_FROM_CREASE" Kind="KIND_TRAIT"/>
+		<Row Type="TRAIT_LEADER_MARATHON_OF_HOPE" Kind="KIND_TRAIT"/>
 	</Types>
 
 	<!-- Define Traits -->
@@ -14,22 +14,30 @@
 		<Row TraitType="TRAIT_CIVILIZATION_BEAUTIFUL_BC" Name="LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_NAME" Description="LOC_TRAIT_CIVILIZATION_BEAUTIFUL_BC_DESCRIPTION"/>
 		<Row TraitType="TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN" Name="LOC_TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN_NAME" Description="LOC_TRAIT_CIVILIZATION_UNIT_CANUCKS_FAN_DESCRIPTION"/>
 		<Row TraitType="TRAIT_CIVILIZATION_IMPROVEMENT_TOTEM_POLE" Name="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_TOTEM_POLE_NAME" Description="LOC_TRAIT_CIVILIZATION_IMPROVEMENT_TOTEM_POLE_DESCRIPTION"/>
-		<Row TraitType="TRAIT_LEADER_CAPTAIN_FROM_CREASE" Name="LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_NAME" Description="LOC_TRAIT_LEADER_CAPTAIN_FROM_CREASE_DESCRIPTION"/>
+		<Row TraitType="TRAIT_LEADER_MARATHON_OF_HOPE" Name="LOC_TRAIT_LEADER_MARATHON_OF_HOPE_NAME" Description="LOC_TRAIT_LEADER_MARATHON_OF_HOPE_DESCRIPTION"/>
 	</Traits>
 
-	<!-- Beautiful BC Modifiers: +100% tourism from ski resorts, seaside resorts, totem poles, national parks. -2 Housing in all cities -->
+	<!-- Beautiful BC Modifiers:
+	     - +100% tourism from ski resorts, seaside resorts, totem poles, national parks
+	     - -2 Housing in all cities
+	     - +1 Amenity from Airports -->
 
-	<!-- Attach modifiers to the trait -->
 	<TraitModifiers>
 		<!-- Housing Penalty -->
 		<Row TraitType="TRAIT_CIVILIZATION_BEAUTIFUL_BC" ModifierId="BEAUTIFUL_BC_HOUSING_PENALTY"/>
-		<!-- Tourism Bonuses (doubled for specific improvements) -->
+		<!-- Amenity from Airports -->
+		<Row TraitType="TRAIT_CIVILIZATION_BEAUTIFUL_BC" ModifierId="BEAUTIFUL_BC_AIRPORT_AMENITY"/>
+		<!-- Tourism bonuses (100% = double) -->
 		<Row TraitType="TRAIT_CIVILIZATION_BEAUTIFUL_BC" ModifierId="BEAUTIFUL_BC_SKI_RESORT_TOURISM"/>
 		<Row TraitType="TRAIT_CIVILIZATION_BEAUTIFUL_BC" ModifierId="BEAUTIFUL_BC_SEASIDE_RESORT_TOURISM"/>
 		<Row TraitType="TRAIT_CIVILIZATION_BEAUTIFUL_BC" ModifierId="BEAUTIFUL_BC_NATIONAL_PARK_TOURISM"/>
-		<!-- Captain from the Crease: Defensive bonuses -->
-		<Row TraitType="TRAIT_LEADER_CAPTAIN_FROM_CREASE" ModifierId="CAPTAIN_CREASE_DEFENSE_BONUS"/>
-		<Row TraitType="TRAIT_LEADER_CAPTAIN_FROM_CREASE" ModifierId="CAPTAIN_CREASE_CITY_HEAL"/>
+
+		<!-- Marathon of Hope: +1 Movement on home continent -->
+		<Row TraitType="TRAIT_LEADER_MARATHON_OF_HOPE" ModifierId="MARATHON_HOPE_MOVEMENT_BONUS"/>
+		<!-- Marathon of Hope: 50% cheaper Campus buildings -->
+		<Row TraitType="TRAIT_LEADER_MARATHON_OF_HOPE" ModifierId="MARATHON_HOPE_CAMPUS_DISCOUNT"/>
+		<!-- Marathon of Hope: 50% cheaper Great Scientists (gold purchase) -->
+		<Row TraitType="TRAIT_LEADER_MARATHON_OF_HOPE" ModifierId="MARATHON_HOPE_SCIENTIST_DISCOUNT"/>
 	</TraitModifiers>
 
 	<!-- Define the Modifiers -->
@@ -40,34 +48,48 @@
 			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_POLICY_HOUSING</ModifierType>
 		</Row>
 
-		<!-- +2 Culture in all cities -->
+		<!-- +1 Amenity from Airports -->
+		<Row>
+			<ModifierId>BEAUTIFUL_BC_AIRPORT_AMENITY</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_AMENITY</ModifierType>
+		</Row>
+
+		<!-- Tourism bonuses for improvements/parks -->
 		<Row>
 			<ModifierId>BEAUTIFUL_BC_SKI_RESORT_TOURISM</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_CITY_YIELD_CHANGE</ModifierType>
+			<ModifierType>MODIFIER_PLAYER_ADJUST_TOURISM</ModifierType>
+			<SubjectRequirementSetId>PLAYER_HAS_SKI_RESORT</SubjectRequirementSetId>
 		</Row>
 
-		<!-- +2 Gold in all cities -->
 		<Row>
 			<ModifierId>BEAUTIFUL_BC_SEASIDE_RESORT_TOURISM</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_CITY_YIELD_CHANGE</ModifierType>
+			<ModifierType>MODIFIER_PLAYER_ADJUST_TOURISM</ModifierType>
+			<SubjectRequirementSetId>PLAYER_HAS_SEASIDE_RESORT</SubjectRequirementSetId>
 		</Row>
 
-		<!-- +1 Appeal in all cities -->
 		<Row>
 			<ModifierId>BEAUTIFUL_BC_NATIONAL_PARK_TOURISM</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_CITY_APPEAL</ModifierType>
+			<ModifierType>MODIFIER_PLAYER_ADJUST_TOURISM</ModifierType>
+			<SubjectRequirementSetId>PLAYER_HAS_NATIONAL_PARK</SubjectRequirementSetId>
 		</Row>
 
-		<!-- Captain from the Crease: +5 Combat Strength when defending -->
+		<!-- Marathon of Hope: +1 Movement on home continent -->
 		<Row>
-			<ModifierId>CAPTAIN_CREASE_DEFENSE_BONUS</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_UNITS_GRANT_ABILITY</ModifierType>
+			<ModifierId>MARATHON_HOPE_MOVEMENT_BONUS</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_UNITS_ADJUST_MOVEMENT</ModifierType>
+			<SubjectRequirementSetId>UNIT_ON_HOME_CONTINENT</SubjectRequirementSetId>
 		</Row>
 
-		<!-- Captain from the Crease: Cities heal faster -->
+		<!-- Marathon of Hope: 50% discount on Campus buildings -->
 		<Row>
-			<ModifierId>CAPTAIN_CREASE_CITY_HEAL</ModifierId>
-			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_CITY_HEALING</ModifierType>
+			<ModifierId>MARATHON_HOPE_CAMPUS_DISCOUNT</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_PURCHASE_COST</ModifierType>
+		</Row>
+
+		<!-- Marathon of Hope: 50% discount on Great Scientists -->
+		<Row>
+			<ModifierId>MARATHON_HOPE_SCIENTIST_DISCOUNT</ModifierId>
+			<ModifierType>MODIFIER_PLAYER_ADJUST_GREAT_PERSON_PATRONAGE_DISCOUNT</ModifierType>
 		</Row>
 	</Modifiers>
 
@@ -76,50 +98,51 @@
 		<!-- Housing Penalty: -2 -->
 		<Row ModifierId="BEAUTIFUL_BC_HOUSING_PENALTY" Name="Amount" Value="-2"/>
 
-		<!-- Culture bonus -->
-		<Row ModifierId="BEAUTIFUL_BC_SKI_RESORT_TOURISM" Name="YieldType" Value="YIELD_CULTURE"/>
-		<Row ModifierId="BEAUTIFUL_BC_SKI_RESORT_TOURISM" Name="Amount" Value="2"/>
+		<!-- +1 Amenity from Airports -->
+		<Row ModifierId="BEAUTIFUL_BC_AIRPORT_AMENITY" Name="BuildingType" Value="BUILDING_AIRPORT"/>
+		<Row ModifierId="BEAUTIFUL_BC_AIRPORT_AMENITY" Name="Amount" Value="1"/>
 
-		<!-- Gold bonus -->
-		<Row ModifierId="BEAUTIFUL_BC_SEASIDE_RESORT_TOURISM" Name="YieldType" Value="YIELD_GOLD"/>
-		<Row ModifierId="BEAUTIFUL_BC_SEASIDE_RESORT_TOURISM" Name="Amount" Value="2"/>
+		<!-- Tourism bonuses (100% increase = double) -->
+		<Row ModifierId="BEAUTIFUL_BC_SKI_RESORT_TOURISM" Name="Amount" Value="100"/>
+		<Row ModifierId="BEAUTIFUL_BC_SEASIDE_RESORT_TOURISM" Name="Amount" Value="100"/>
+		<Row ModifierId="BEAUTIFUL_BC_NATIONAL_PARK_TOURISM" Name="Amount" Value="100"/>
 
-		<!-- Appeal bonus -->
-		<Row ModifierId="BEAUTIFUL_BC_NATIONAL_PARK_TOURISM" Name="Amount" Value="1"/>
+		<!-- Marathon of Hope: +1 Movement -->
+		<Row ModifierId="MARATHON_HOPE_MOVEMENT_BONUS" Name="Amount" Value="1"/>
 
-		<!-- Captain from the Crease: Grant garrison ability -->
-		<Row ModifierId="CAPTAIN_CREASE_DEFENSE_BONUS" Name="AbilityType" Value="ABILITY_VANCOUVER_DEFENDER"/>
+		<!-- Marathon of Hope: 50% discount on Campus buildings -->
+		<Row ModifierId="MARATHON_HOPE_CAMPUS_DISCOUNT" Name="DistrictType" Value="DISTRICT_CAMPUS"/>
+		<Row ModifierId="MARATHON_HOPE_CAMPUS_DISCOUNT" Name="Amount" Value="-50"/>
 
-		<!-- Captain from the Crease: +10 HP heal per turn -->
-		<Row ModifierId="CAPTAIN_CREASE_CITY_HEAL" Name="Amount" Value="10"/>
+		<!-- Marathon of Hope: 50% discount on Great Scientists -->
+		<Row ModifierId="MARATHON_HOPE_SCIENTIST_DISCOUNT" Name="GreatPersonClassType" Value="GREAT_PERSON_CLASS_SCIENTIST"/>
+		<Row ModifierId="MARATHON_HOPE_SCIENTIST_DISCOUNT" Name="Amount" Value="50"/>
 	</ModifierArguments>
 
-	<!-- Define the defender ability -->
-	<Types>
-		<Row Type="ABILITY_VANCOUVER_DEFENDER" Kind="KIND_ABILITY"/>
-	</Types>
+	<!-- Requirement Sets -->
+	<RequirementSets>
+		<Row RequirementSetId="UNIT_ON_HOME_CONTINENT" RequirementSetType="REQUIREMENTSET_TEST_ALL"/>
+		<Row RequirementSetId="PLAYER_HAS_SKI_RESORT" RequirementSetType="REQUIREMENTSET_TEST_ANY"/>
+		<Row RequirementSetId="PLAYER_HAS_SEASIDE_RESORT" RequirementSetType="REQUIREMENTSET_TEST_ANY"/>
+		<Row RequirementSetId="PLAYER_HAS_NATIONAL_PARK" RequirementSetType="REQUIREMENTSET_TEST_ANY"/>
+	</RequirementSets>
 
-	<Tags>
-		<Row Tag="CLASS_VANCOUVER_DEFENDER" Vocabulary="ABILITY_CLASS"/>
-	</Tags>
+	<RequirementSetRequirements>
+		<Row RequirementSetId="UNIT_ON_HOME_CONTINENT" RequirementId="REQUIRES_UNIT_ON_PLAYERS_HOME_CONTINENT"/>
+		<Row RequirementSetId="PLAYER_HAS_SKI_RESORT" RequirementId="REQUIRES_PLAYER_HAS_SKI_RESORT"/>
+		<Row RequirementSetId="PLAYER_HAS_SEASIDE_RESORT" RequirementId="REQUIRES_PLAYER_HAS_SEASIDE_RESORT"/>
+		<Row RequirementSetId="PLAYER_HAS_NATIONAL_PARK" RequirementId="REQUIRES_PLAYER_HAS_NATIONAL_PARK"/>
+	</RequirementSetRequirements>
 
-	<TypeTags>
-		<Row Type="ABILITY_VANCOUVER_DEFENDER" Tag="CLASS_VANCOUVER_DEFENDER"/>
-	</TypeTags>
+	<Requirements>
+		<Row RequirementId="REQUIRES_UNIT_ON_PLAYERS_HOME_CONTINENT" RequirementType="REQUIREMENT_PLOT_IS_OWNER_CAPITAL_CONTINENT"/>
+		<Row RequirementId="REQUIRES_PLAYER_HAS_SKI_RESORT" RequirementType="REQUIREMENT_PLAYER_HAS_IMPROVEMENT"/>
+		<Row RequirementId="REQUIRES_PLAYER_HAS_SEASIDE_RESORT" RequirementType="REQUIREMENT_PLAYER_HAS_IMPROVEMENT"/>
+		<Row RequirementId="REQUIRES_PLAYER_HAS_NATIONAL_PARK" RequirementType="REQUIREMENT_PLAYER_HAS_NATIONAL_PARK"/>
+	</Requirements>
 
-	<UnitAbilities>
-		<Row UnitAbilityType="ABILITY_VANCOUVER_DEFENDER" Name="LOC_ABILITY_VANCOUVER_DEFENDER_NAME" Description="LOC_ABILITY_VANCOUVER_DEFENDER_DESCRIPTION"/>
-	</UnitAbilities>
-
-	<UnitAbilityModifiers>
-		<Row UnitAbilityType="ABILITY_VANCOUVER_DEFENDER" ModifierId="VANCOUVER_DEFENDER_COMBAT_BONUS"/>
-	</UnitAbilityModifiers>
-
-	<Modifiers>
-		<Row ModifierId="VANCOUVER_DEFENDER_COMBAT_BONUS" ModifierType="MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH"/>
-	</Modifiers>
-
-	<ModifierArguments>
-		<Row ModifierId="VANCOUVER_DEFENDER_COMBAT_BONUS" Name="Amount" Value="5"/>
-	</ModifierArguments>
+	<RequirementArguments>
+		<Row RequirementId="REQUIRES_PLAYER_HAS_SKI_RESORT" Name="ImprovementType" Value="IMPROVEMENT_SKI_RESORT"/>
+		<Row RequirementId="REQUIRES_PLAYER_HAS_SEASIDE_RESORT" Name="ImprovementType" Value="IMPROVEMENT_BEACH_RESORT"/>
+	</RequirementArguments>
 </GameData>

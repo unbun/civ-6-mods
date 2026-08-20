@@ -88,6 +88,10 @@
 			<File>Data/NewYork_Units.xml</File>
 			<File>Data/NewYork_Buildings.xml</File>
 		</UpdateDatabase>
+		<AddGameplayScripts id="VancouverScripts">
+			<File>Scripts/Vancouver_CanucksFan.lua</File>
+			<File>Scripts/NewYork_KnicksFan.lua</File>
+		</AddGameplayScripts>
 		<UpdateText id="GameplayText_Vancouver_NewYork">
 			<File>Text/Vancouver_Text.xml</File>
 			<File>Text/NewYork_Text.xml</File>
@@ -188,6 +192,8 @@
 		<File>Data/NewYork_Units.xml</File>
 		<File>Data/NewYork_Buildings.xml</File>
 		<File>Data/NewYork_Colors.xml</File>
+		<File>Scripts/Vancouver_CanucksFan.lua</File>
+		<File>Scripts/NewYork_KnicksFan.lua</File>
 		<File>Text/Vancouver_Text.xml</File>
 		<File>Text/NewYork_Text.xml</File>
 		<File>Icons/Vancouver_Icons.xml</File>

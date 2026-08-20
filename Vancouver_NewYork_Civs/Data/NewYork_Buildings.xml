@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- New York Unique Building: The Egg (replaces Museum) -->
+<!-- New York Unique Building: The Egg (replaces both Art Museum and Archaeological Museum) -->
 <GameData>
 	<!-- Define Types -->
 	<Types>
@@ -20,30 +20,32 @@
 			<AdvisorType>ADVISOR_CULTURE</AdvisorType>
 			<PurchaseYield>YIELD_GOLD</PurchaseYield>
 			<CitizenSlots>1</CitizenSlots>
-			<Entertainment>0</Entertainment>
+			<Entertainment>-3</Entertainment>
 			<Housing>0</Housing>
 		</Row>
 	</Buildings>
 
-	<!-- Building Replaces Art Museum and Archaeological Museum -->
+	<!-- Building Replaces both Art Museum and Archaeological Museum -->
 	<BuildingReplaces>
 		<Row CivUniqueBuildingType="BUILDING_THE_EGG" ReplacesBuildingType="BUILDING_MUSEUM_ART"/>
+		<Row CivUniqueBuildingType="BUILDING_THE_EGG" ReplacesBuildingType="BUILDING_MUSEUM_ARTIFACT"/>
 	</BuildingReplaces>
 
-	<!-- Building Yields: +2 Culture -->
+	<!-- Building Yields: +4 Culture -->
 	<Building_YieldChanges>
-		<Row BuildingType="BUILDING_THE_EGG" YieldType="YIELD_CULTURE" YieldChange="2"/>
+		<Row BuildingType="BUILDING_THE_EGG" YieldType="YIELD_CULTURE" YieldChange="4"/>
 	</Building_YieldChanges>
 
-	<!-- Great Person Points: +1 Writer, +1 Artist, +1 Musician -->
+	<!-- Great Person Points: +2 Writer, +2 Artist, +2 Musician -->
 	<Building_GreatPersonPoints>
-		<Row BuildingType="BUILDING_THE_EGG" GreatPersonClassType="GREAT_PERSON_CLASS_WRITER" PointsPerTurn="1"/>
-		<Row BuildingType="BUILDING_THE_EGG" GreatPersonClassType="GREAT_PERSON_CLASS_ARTIST" PointsPerTurn="1"/>
-		<Row BuildingType="BUILDING_THE_EGG" GreatPersonClassType="GREAT_PERSON_CLASS_MUSICIAN" PointsPerTurn="1"/>
+		<Row BuildingType="BUILDING_THE_EGG" GreatPersonClassType="GREAT_PERSON_CLASS_WRITER" PointsPerTurn="2"/>
+		<Row BuildingType="BUILDING_THE_EGG" GreatPersonClassType="GREAT_PERSON_CLASS_ARTIST" PointsPerTurn="2"/>
+		<Row BuildingType="BUILDING_THE_EGG" GreatPersonClassType="GREAT_PERSON_CLASS_MUSICIAN" PointsPerTurn="2"/>
 	</Building_GreatPersonPoints>
 
-	<!-- Great Works Slots: 2 Art slots -->
+	<!-- Great Works Slots: 3 Art slots + 3 Artifact slots -->
 	<Building_GreatWorks>
-		<Row BuildingType="BUILDING_THE_EGG" GreatWorkSlotType="GREATWORKSLOT_ART" NumSlots="2"/>
+		<Row BuildingType="BUILDING_THE_EGG" GreatWorkSlotType="GREATWORKSLOT_ART" NumSlots="3"/>
+		<Row BuildingType="BUILDING_THE_EGG" GreatWorkSlotType="GREATWORKSLOT_ARTIFACT" NumSlots="3"/>
 	</Building_GreatWorks>
 </GameData>
