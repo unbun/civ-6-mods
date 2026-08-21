@@ -29,9 +29,19 @@
 		</Row>
 	</Improvements>
 
+	<!-- Valid Terrains: Can be built on grass, plains, or tundra -->
+	<Improvement_ValidTerrains>
+		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TerrainType="TERRAIN_GRASS"/>
+		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TerrainType="TERRAIN_GRASS_HILLS"/>
+		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TerrainType="TERRAIN_PLAINS"/>
+		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TerrainType="TERRAIN_PLAINS_HILLS"/>
+		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TerrainType="TERRAIN_TUNDRA"/>
+		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" TerrainType="TERRAIN_TUNDRA_HILLS"/>
+	</Improvement_ValidTerrains>
+
 	<!-- Valid Features: Must be built on Woods (Forest) -->
 	<Improvement_ValidFeatures>
-		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" FeatureType="FEATURE_FOREST" PrereqTech="TECH_SAILING"/>
+		<Row ImprovementType="IMPROVEMENT_TOTEM_POLE" FeatureType="FEATURE_FOREST"/>
 	</Improvement_ValidFeatures>
 
 	<!-- Builder can build this -->

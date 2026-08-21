@@ -57,11 +57,17 @@ function TriggerRiot(playerID, unit)
 	end
 
 	-- Check if unit is in a city (garrisoned)
-	local city = Cities.GetCityInPlot(plot)
-	if city then
-		-- Damage the city
-		DamageCity(playerID, city, unit)
-		return
+	-- Use plot:IsCity() and find the city from the player's cities
+	if plot:IsCity() then
+		local player = Players[playerID]
+		local playerCities = player:GetCities()
+		for _, city in playerCities:Members() do
+			local cityX, cityY = city:GetX(), city:GetY()
+			if cityX == x and cityY == y then
+				DamageCity(playerID, city, unit)
+				return
+			end
+		end
 	end
 
 	-- Check if tile has a pillageable improvement
@@ -99,20 +105,36 @@ end
 
 -- =============================================================================
 -- FUNCTION: Damage City
--- Deal damage to the garrisoned city
+-- Deal damage to the garrisoned city (damages walls if present, otherwise city center)
 -- =============================================================================
 function DamageCity(playerID, city, unit)
-	local cityName = city:GetName()
-	local currentDamage = city:GetDamage()
-	local maxDamage = city:GetMaxDamage()
+	local cityName = Locale.Lookup(city:GetName())
+	local x, y = city:GetX(), city:GetY()
 
-	-- Calculate new damage (don't exceed max)
-	local newDamage = math.min(currentDamage + CITY_DAMAGE, maxDamage - 1)
+	-- Get the city's district (city center)
+	local cityDistrict = city:GetDistricts():GetDistrict(GameInfo.Districts["DISTRICT_CITY_CENTER"].Index)
 
-	-- Apply damage
-	city:SetDamage(newDamage)
+	if cityDistrict then
+		-- Check for walls first
+		local wallDamage = cityDistrict:GetDamage(DefenseTypes.DISTRICT_OUTER)
+		local maxWallDamage = cityDistrict:GetMaxDamage(DefenseTypes.DISTRICT_OUTER)
 
-	print("Canucks Fan riots in " .. cityName .. "! City takes " .. CITY_DAMAGE .. " damage")
+		if maxWallDamage > 0 then
+			-- City has walls, damage them
+			local newWallDamage = math.min(wallDamage + CITY_DAMAGE, maxWallDamage - 1)
+			cityDistrict:SetDamage(DefenseTypes.DISTRICT_OUTER, newWallDamage)
+			print("Canucks Fan riots in " .. cityName .. "! Walls take " .. CITY_DAMAGE .. " damage")
+		else
+			-- No walls, damage city center directly
+			local centerDamage = cityDistrict:GetDamage(DefenseTypes.DISTRICT_GARRISON)
+			local maxCenterDamage = cityDistrict:GetMaxDamage(DefenseTypes.DISTRICT_GARRISON)
+			local newCenterDamage = math.min(centerDamage + CITY_DAMAGE, maxCenterDamage - 1)
+			cityDistrict:SetDamage(DefenseTypes.DISTRICT_GARRISON, newCenterDamage)
+			print("Canucks Fan riots in " .. cityName .. "! City takes " .. CITY_DAMAGE .. " damage")
+		end
+	else
+		print("Canucks Fan riot failed - could not find city center for " .. cityName)
+	end
 
 	-- Notify the player
 	if playerID == Game.GetLocalPlayer() then
