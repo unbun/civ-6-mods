@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ACoIaF GS - Setup Unlock
+  Widens the city-state and player ranges for the two ACoIaF Gathering Storm
+  Westeros maps so the setup screen shows working sliders instead of a
+  locked value.
+
+  The base mod ships MinCityStates == MaxCityStates, which is what greys the
+  control out. This only changes those bounds; it does not touch terrain,
+  start positions, leaders or any gameplay rule.
+
+  MaxCityStates is capped at the number the map author validated for each map.
+  Raising it beyond that risks asking for more city-states than the ruleset
+  has civs to fill.
+-->
+<GameInfo>
+	<MapSizes>
+
+		<!-- TSL Westeros (GSWesterosStandard) - 27 city-state start positions on the map -->
+		<Update>
+			<Where Domain="{e769d0ed-e2de-43ec-b88c-085acfb4a89e}Maps/GSWesterosStandard.Civ6Map"/>
+			<Set MinCityStates="0"
+			     MaxCityStates="25"
+			     DefaultCityStates="8"
+			     MinPlayers="2"
+			     MaxPlayers="19"
+			     DefaultPlayers="6"/>
+		</Update>
+
+		<!-- TSL Westeros and Essos (GSWesterosEssosHuge) -->
+		<Update>
+			<Where Domain="{e769d0ed-e2de-43ec-b88c-085acfb4a89e}Maps/GSWesterosEssosHuge.Civ6Map"/>
+			<Set MinCityStates="0"
+			     MaxCityStates="42"
+			     DefaultCityStates="12"
+			     MinPlayers="2"
+			     MaxPlayers="19"
+			     DefaultPlayers="8"/>
+		</Update>
+
+	</MapSizes>
+</GameInfo>

@@ -1,0 +1,22 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Civ VI runtime artifacts - never commit these
+*.Civ6Save
+Logs/
+*.log
+
+# SQLite sidecar files, in case a map is opened by a tool
+*.Civ6Map-journal
+*.Civ6Map-wal
+*.Civ6Map-shm
+
+# Local build output
+*.zip

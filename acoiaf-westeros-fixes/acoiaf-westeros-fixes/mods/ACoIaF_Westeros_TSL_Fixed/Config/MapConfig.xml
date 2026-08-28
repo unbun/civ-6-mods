@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ACoIaF - Westeros TSL (Fixed)
+
+  Registers a repaired copy of the True Start Location Westeros map as its own
+  entry in the map list, and gives it working city-state and player sliders.
+
+  Nothing in the Steam workshop folder is modified, so mod updates cannot
+  revert any of this.
+
+  The original GSWesterosStandard.Civ6Map shipped with an unusable player
+  roster: 54 rows all set to RANDOM, against 48 start positions bound to
+  named leaders. This copy has that roster cleared and the map flagged Basic,
+  so the setup screen controls who plays while the TSL start positions still
+  place everyone on their proper tile.
+-->
+<GameInfo>
+
+	<!-- Add the fixed map to the map list. -->
+	<Maps>
+		<Row File="{34F7C9F9-EF93-4203-9F1F-223C83D46B6C}Maps/TSLWesterosFixed.Civ6Map"
+		     Name="LOC_MAP_TSL_WESTEROS_FIXED_NAME"
+		     Description="LOC_MAP_TSL_WESTEROS_FIXED_DESCRIPTION"
+		     SortIndex="75"/>
+	</Maps>
+
+	<!-- Point this map's MapSize parameter at our own domain below. -->
+	<MapDomainOverrides>
+		<Row Map="{34F7C9F9-EF93-4203-9F1F-223C83D46B6C}Maps/TSLWesterosFixed.Civ6Map"
+		     ParameterId="MapSize"
+		     Domain="{34F7C9F9-EF93-4203-9F1F-223C83D46B6C}Maps/TSLWesterosFixed.Civ6Map"/>
+	</MapDomainOverrides>
+
+	<MapSizes>
+		<!--
+		  Sliders for our map. Min and Max differ, which is what makes the
+		  control draggable; the base mod ships them equal and the game
+		  greys it out. Max city-states is capped at what the map author
+		  validated for this terrain.
+		-->
+		<Row Domain="{34F7C9F9-EF93-4203-9F1F-223C83D46B6C}Maps/TSLWesterosFixed.Civ6Map"
+		     MapSizeType="MAPSIZE_STANDARD"
+		     Name="LOC_MAPSIZE_STANDARD_NAME"
+		     Description="LOC_MAPSIZE_STANDARD_DESCRIPTION"
+		     MinPlayers="2"   MaxPlayers="19"  DefaultPlayers="6"
+		     MinCityStates="0" MaxCityStates="25" DefaultCityStates="8"
+		     SortIndex="10"/>
+
+		<!--
+		  The stock ACoIaF maps are handled by the separate Setup Unlock mod,
+		  so nothing about them is touched here. Keeping the two mods from
+		  editing the same rows avoids load-order surprises.
+		-->
+	</MapSizes>
+
+	<!-- Setup-screen text. -->
+	<LocalizedText>
+		<Row Tag="LOC_MAP_TSL_WESTEROS_FIXED_NAME" Language="en_US">
+			<Text>Westeros - TSL (Fixed)</Text>
+		</Row>
+		<Row Tag="LOC_MAP_TSL_WESTEROS_FIXED_DESCRIPTION" Language="en_US">
+			<Text>True Start Location Westeros. Every house begins at its ancestral seat. City-state and player counts are adjustable.</Text>
+		</Row>
+	</LocalizedText>
+
+</GameInfo>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="4F68C105-6D4C-4285-BCBA-8C9AC2441632" version="1">
+	<Properties>
+		<Name>ACoIaF GS - Leader Pool</Name>
+		<Teaser>Restores the leader pool pickers in Advanced Setup.</Teaser>
+		<Description>Declares LeaderPool1 and LeaderPool2 for the ACoIaF GS ruleset, restoring the Advanced Setup controls that let you choose which leaders a RANDOM slot can draw from. The base mod never declared these parameters for its own ruleset, so they were missing.</Description>
+		<Authors>Companion mod</Authors>
+		<CompatibleVersions>2.0</CompatibleVersions>
+		<AffectsSavedGames>0</AffectsSavedGames>
+	</Properties>
+
+	<References>
+		<Mod id="11865ab3-24cd-4c0a-96cc-a8ae7df1b31b" title="ACoIaF"/>
+		<Mod id="e769d0ed-e2de-43ec-b88c-085acfb4a89e" title="ACoIaF GS"/>
+	</References>
+
+	<ActionCriteria>
+		<Criteria id="AlwaysOn" any="true">
+			<AlwaysMet/>
+		</Criteria>
+	</ActionCriteria>
+
+	<FrontEndActions>
+		<UpdateDatabase id="LeaderPool_Config" criteria="AlwaysOn">
+			<Properties>
+				<LoadOrder>5500</LoadOrder>
+			</Properties>
+			<File>Config/LeaderPool.xml</File>
+		</UpdateDatabase>
+	</FrontEndActions>
+
+	<Files>
+		<File>Config/LeaderPool.xml</File>
+	</Files>
+</Mod>

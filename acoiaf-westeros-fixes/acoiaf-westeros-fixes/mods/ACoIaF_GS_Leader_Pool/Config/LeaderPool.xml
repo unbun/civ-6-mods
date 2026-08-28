@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ACoIaF GS - Leader Pool
+
+  Restores the leader pool pickers in Advanced Setup for the ACoIaF GS
+  ruleset.
+
+  Advanced-setup parameters are declared per ruleset. The base game declares
+  LeaderPool1 and LeaderPool2 separately for RULESET_STANDARD,
+  RULESET_EXPANSION_1 and RULESET_EXPANSION_2, each pointed at that ruleset's
+  own player domain. ACoIaF GS creates a new ruleset (RULESET_ACOIAF_2) with
+  its own domain (ACoIaF_GS_Ruleset_Players) but never declares these two
+  parameters, so the controls vanish.
+
+  These rows copy the base game's Expansion 2 definitions verbatim, changing
+  only the ruleset key and the domain.
+
+  With this enabled you can restrict which leaders RANDOM draws from — which
+  makes the separate "No Night King" mod unnecessary. Both players must have
+  this in the same state.
+
+  IF THE PICKERS APPEAR BUT ARE EMPTY:
+  the domain prefix is wrong. Change both Domain values from
+      Domain="Players:ACoIaF_GS_Ruleset_Players"
+  to
+      Domain="ACoIaF_GS_Ruleset_Players"
+  and restart the game. The base game uses the prefixed form, but the mod
+  refers to its domain without a prefix elsewhere in its own config, so this
+  is the one detail worth trying both ways.
+-->
+<GameInfo>
+	<Parameters>
+
+		<Row Key1="Ruleset" Key2="RULESET_ACOIAF_2"
+		     ParameterId="LeaderPool1"
+		     Name="LOC_LEADER_POOL_1_NAME"
+		     Description="LOC_LEADER_POOL_1_DESC"
+		     Domain="Players:ACoIaF_GS_Ruleset_Players"
+		     Hash="0" Array="1"
+		     ConfigurationGroup="Game"
+		     ConfigurationId="LEADER_POOL_1"
+		     GroupId="MapOptions"
+		     UxHint="InvertSelection"
+		     SortIndex="221"/>
+
+		<Row Key1="Ruleset" Key2="RULESET_ACOIAF_2"
+		     ParameterId="LeaderPool2"
+		     Name="LOC_LEADER_POOL_2_NAME"
+		     Description="LOC_LEADER_POOL_2_DESC"
+		     Domain="Players:ACoIaF_GS_Ruleset_Players"
+		     Hash="0" Array="1"
+		     ConfigurationGroup="Game"
+		     ConfigurationId="LEADER_POOL_2"
+		     GroupId="MapOptions"
+		     UxHint="InvertSelection"
+		     SortIndex="222"/>
+
+	</Parameters>
+</GameInfo>

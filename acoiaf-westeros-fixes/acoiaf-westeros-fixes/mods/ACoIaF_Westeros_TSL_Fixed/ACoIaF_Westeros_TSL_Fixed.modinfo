@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="34F7C9F9-EF93-4203-9F1F-223C83D46B6C" version="1">
+	<Properties>
+		<Name>ACoIaF - Westeros TSL (Fixed)</Name>
+		<Teaser>Working True Start Location Westeros map with adjustable city-state and player counts.</Teaser>
+		<Description>Adds a repaired copy of the True Start Location Westeros map from A Civ of Ice and Fire, with the broken player roster rebuilt and working setup sliders. Requires the ACoIaF and ACoIaF GS mods from the Steam Workshop. Does not modify any workshop file, so mod updates will not revert it.</Description>
+		<Authors>Companion mod</Authors>
+		<CompatibleVersions>2.0</CompatibleVersions>
+		<AffectsSavedGames>1</AffectsSavedGames>
+	</Properties>
+
+	<!-- Load after the base mods so our map registration and MapSizes win. -->
+	<References>
+		<Mod id="11865ab3-24cd-4c0a-96cc-a8ae7df1b31b" title="ACoIaF"/>
+		<Mod id="e769d0ed-e2de-43ec-b88c-085acfb4a89e" title="ACoIaF GS"/>
+	</References>
+
+	<ActionCriteria>
+		<Criteria id="AlwaysOn" any="true">
+			<AlwaysMet/>
+		</Criteria>
+	</ActionCriteria>
+
+	<!-- Maps and MapSizes live in the configuration database. -->
+	<FrontEndActions>
+		<UpdateDatabase id="TSLWesterosFixed_Config" criteria="AlwaysOn">
+			<Properties>
+				<LoadOrder>5000</LoadOrder>
+			</Properties>
+			<File>Config/MapConfig.xml</File>
+		</UpdateDatabase>
+	</FrontEndActions>
+
+	<Files>
+		<File>Config/MapConfig.xml</File>
+		<File>Maps/TSLWesterosFixed.Civ6Map</File>
+	</Files>
+</Mod>

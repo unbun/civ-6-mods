@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="65CFFCD4-B26C-4645-AD67-236612874E63" version="1">
+	<Properties>
+		<Name>ACoIaF GS - Setup Unlock</Name>
+		<Teaser>Adjustable city-state and player counts for the ACoIaF GS Westeros maps.</Teaser>
+		<Description>Widens the MapSizes bounds shipped by A Civ of Ice and Fire (Gathering Storm) so the city-state count is a working slider rather than a locked value. Does not modify terrain, start positions, leaders or gameplay rules.</Description>
+		<Authors>Companion mod</Authors>
+		<CompatibleVersions>2.0</CompatibleVersions>
+		<AffectsSavedGames>0</AffectsSavedGames>
+	</Properties>
+
+	<!-- Load after ACoIaF GS so this Update overwrites its MapSizes rows. -->
+	<References>
+		<Mod id="e769d0ed-e2de-43ec-b88c-085acfb4a89e" title="ACoIaF GS"/>
+		<Mod id="11865ab3-24cd-4c0a-96cc-a8ae7df1b31b" title="ACoIaF"/>
+	</References>
+
+	<ActionCriteria>
+		<Criteria id="AlwaysOn" any="true">
+			<AlwaysMet/>
+		</Criteria>
+	</ActionCriteria>
+
+	<!-- MapSizes lives in the configuration database, so this is a FrontEnd action only. -->
+	<FrontEndActions>
+		<UpdateDatabase id="ACoIaF_GS_SetupUnlock_Config" criteria="AlwaysOn">
+			<Properties>
+				<LoadOrder>5000</LoadOrder>
+			</Properties>
+			<File>Config/SetupUnlock.xml</File>
+		</UpdateDatabase>
+	</FrontEndActions>
+
+	<Files>
+		<File>Config/SetupUnlock.xml</File>
+	</Files>
+</Mod>
